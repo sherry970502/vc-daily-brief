@@ -1,103 +1,111 @@
 {
-  "updated_at": "2026-11-28T08:49:06.494827+00:00",
+  "updated_at": "2026-11-29T08:34:32.321211+00:00",
   "period_hours": 24,
-  "article_count": 12,
+  "article_count": 13,
   "articles": [
     {
-      "source": "Fortune",
+      "source": "TechCrunch",
       "lang": "en",
-      "title": "India uses $1.62 billion in Nepal aid to lock in regional influence—and perhaps ward off China, analysts say",
-      "url": "https://fortune.com/2026/11/28/nepal-india-aid-floods-china/",
-      "published_at": "2026-11-28T05:01:00+00:00",
-      "summary": "The money is about more than rebuilding damaged roads and homes."
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published_at": "2026-11-28T22:28:01+00:00",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "published_at": "2026-11-28T16:43:39+00:00",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Inflation is squeezing Americans so hard that rising grocery bills are now a top reason Black Friday shoppers are cutting back",
-      "url": "https://fortune.com/2026/11/27/inflation-squeezing-americans-so-hard-rising-grocery-bills-top-reason-cut-back-black-friday-shopping/",
-      "published_at": "2026-11-27T19:37:28+00:00",
-      "summary": "A new survey shows Black Friday budgets are shrinking as rising living and grocery costs squeeze shoppers."
+      "title": "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, while Musk fumed about Pentagon’s use of a cheaper service, report says",
+      "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+      "published_at": "2026-11-29T00:24:22+00:00",
+      "summary": "While SpaceX could deactivate terminals in Iran, dissidents and ordinary Iranians are using them to bypass internet controls"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Crate & Barrel CEO plans a 50-store expansion to win customers from rivals: ‘It’s absolutely a market steal play.’",
-      "url": "https://fortune.com/2026/11/27/crate-barrel-store-expansion-ceo-janet-hayes-market-share-rivals/",
-      "published_at": "2026-11-27T16:00:00+00:00",
-      "summary": "After steering the retailer through a pandemic and tariff shocks, Janet Hayes says growth in a slow furniture market will come at rivals’ expense."
+      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "published_at": "2026-11-28T15:00:00+00:00",
+      "summary": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Jensen Huang was gone for 11 days. That was Nvidia’s succession test, and the board failed it",
-      "url": "https://fortune.com/2026/11/27/nvidia-jensen-huang-succession-test-board-failed-andrea-petrone/",
-      "published_at": "2026-11-27T12:30:00+00:00",
-      "summary": "A CEO nobody can replace is a CEO nobody can refuse."
+      "title": "Why China’s AI bench is harder to beat than any single lab",
+      "url": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
+      "published_at": "2026-11-28T22:00:00+00:00",
+      "summary": "The U.S. has three frontier champions. China has a rotating cast of dozens, each strong enough to reshape the economics of intelligence."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "AI boom or bust? 10 under-the-radar stock picks and investing ideas for either scenario",
-      "url": "https://fortune.com/2026/11/27/how-to-invest-in-2027-ai-boom-bubble-bust-best-etfs-to-protect-your-portfolio/",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "summary": "Nobody knows which way 2027 will break. These bets are designed to hold up either way."
+      "title": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
+      "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
+      "published_at": "2026-11-28T21:43:10+00:00",
+      "summary": "“We are engaged in a silent war that is far more difficult than one in which missiles are launched and destruction is caused.”"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "5 trends that will define 2027—and how to invest in them",
-      "url": "https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "summary": "The AI buildout and the weight-loss drug boom are still going strong. But higher interest rates, uncertainty over defense spending, and a rush to build solar projects could reward investors in less obvious places."
+      "title": "Jensen Huang faces Congress after Trump ‘made the deal’ to restore him. Nvidia gave $25 million to his ballroom",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+      "published_at": "2026-11-28T20:16:34+00:00",
+      "summary": "Nvidia's board brought Huang back on Nov. 23. Now he faces three House committees and a public Senate Banking hearing on export controls and Alice Huang."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Chanel’s CEO Leena Nair makes the case for human made ‘beauty and creation.’ In an era of AI saturation, her $19 billion-a-year business depends on it",
-      "url": "https://fortune.com/2026/11/27/chanel-ceo-leena-nair-human-made-beauty-creation/",
-      "published_at": "2026-11-27T13:13:01+00:00",
-      "summary": "Chanel's CEO says business leaders are living through an “unprecedented” period of transformation and fragility, and that it's time to prioritize human ingenuity and talent"
+      "title": "The Steelers cut Aaron Rodgers. They still owe him about $8.56 million",
+      "url": "https://fortune.com/2026/11/28/steelers-aaron-rodgers-contract-money-owed-net-worth/",
+      "published_at": "2026-11-28T19:10:26+00:00",
+      "summary": "Pittsburgh still owes Aaron Rodgers $8.56 million after his release, unless it challenges the guarantee, and his career NFL pay sits near $417 million."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "I have a front-row seat to Norway’s cutting-edge AI newsroom experiment. Even with AI on more than 200 stories a day, a human still checks every one",
-      "url": "https://fortune.com/2026/11/27/checking-ai-work-human-in-the-loop-newsrooms/",
-      "published_at": "2026-11-27T13:00:00+00:00",
-      "summary": "The check is cheap for whoever did the work."
+      "title": "After the ‘Black October’ hacking spree, another wave of cyberattacks tests the West’s digital foundations as military and spy agencies are targeted",
+      "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+      "published_at": "2026-11-28T18:34:23+00:00",
+      "summary": "Sources told Reuters on Friday that hackers broke into Cloud One, the U.S. Air Force's flagship cloud computing platform."
     },
     {
-      "source": "VentureBeat",
+      "source": "Fortune",
       "lang": "en",
-      "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us",
-      "published_at": "2026-11-27T19:16:10+00:00",
-      "summary": "<p>For most of human history, a landmark mathematical conjecture fell perhaps once a decade, usually after a lone scholar spent years pacing a quiet office, filling chalkboards with dead ends.</p><p><a href=\"https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-i"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "published_at": "2026-11-27T13:00:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entr"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "published_at": "2026-11-27T10:48:47+00:00",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and f"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "published_at": "2026-11-27T10:00:00+00:00",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s"
+      "title": "Lauren C. Templeton’s 3 rules for ‘maximum pessimism’ investing",
+      "url": "https://fortune.com/2026/11/28/lauren-c-templetons-3-rules-for-maximum-pessimism-investing/",
+      "published_at": "2026-11-28T15:00:00+00:00",
+      "summary": "The hedge fund manager treats a market crash as an opportunity for a “shopping spree.”"
     }
   ]
 }

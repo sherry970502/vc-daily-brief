@@ -1,111 +1,151 @@
 {
-  "updated_at": "2026-11-29T08:34:32.321211+00:00",
+  "updated_at": "2026-11-30T09:43:55.569333+00:00",
   "period_hours": 24,
-  "article_count": 13,
+  "article_count": 18,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "published_at": "2026-11-28T22:28:01+00:00",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published_at": "2026-11-29T21:54:57+00:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "published_at": "2026-11-29T20:20:12+00:00",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published_at": "2026-11-29T19:46:59+00:00",
       "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published_at": "2026-11-28T20:45:00+00:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "published_at": "2026-11-29T18:38:49+00:00",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published_at": "2026-11-28T17:46:47+00:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "published_at": "2026-11-29T18:00:00+00:00",
+      "summary": "At over $300, the QuietOn are a pricey purchase."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "published_at": "2026-11-28T16:43:39+00:00",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "published_at": "2026-11-29T17:35:00+00:00",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, while Musk fumed about Pentagon’s use of a cheaper service, report says",
-      "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
-      "published_at": "2026-11-29T00:24:22+00:00",
-      "summary": "While SpaceX could deactivate terminals in Iran, dissidents and ordinary Iranians are using them to bypass internet controls"
+      "title": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
+      "url": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
+      "published_at": "2026-11-30T08:08:00+00:00",
+      "summary": "Tom Eggemeier survived a bruising $10.2 billion private equity buyout and a battered SaaS sector. His bet on \"outcome-based\" AI pricing could redraw the software playbook and he's convinced the humans will be fine."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
-      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
-      "published_at": "2026-11-28T15:00:00+00:00",
-      "summary": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the movement that helped create it."
+      "title": "‘The bank grew very quickly’: How United Fidelity’s affordable-housing bet became 2026’s biggest bank failure",
+      "url": "https://fortune.com/2026/11/30/united-fidelity-bank-failure-apartment-loans-analysis/",
+      "published_at": "2026-11-30T08:01:00+00:00",
+      "summary": "United Fidelity's apartment loans went from almost no reported problems to 80% nonaccrual in one quarter."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Why China’s AI bench is harder to beat than any single lab",
-      "url": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
-      "published_at": "2026-11-28T22:00:00+00:00",
-      "summary": "The U.S. has three frontier champions. China has a rotating cast of dozens, each strong enough to reshape the economics of intelligence."
+      "title": "Your 2025 income sets your 2027 Medicare premiums, and $1 over the line can cost $1,189",
+      "url": "https://fortune.com/2026/11/30/medicare-premiums-2027-irmaa-2025-income/",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "summary": "CMS set the 2027 standard Part B premium at $209.40. For higher earners, surcharges tied to 2025 tax returns kick in in full at each income threshold, with no phase-in."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
-      "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
-      "published_at": "2026-11-28T21:43:10+00:00",
-      "summary": "“We are engaged in a silent war that is far more difficult than one in which missiles are launched and destruction is caused.”"
+      "title": "‘If the wrong bill passes, I could lose my market’: Republicans have less than three weeks to give Trump the farm bill he wants",
+      "url": "https://fortune.com/2026/11/30/farm-bill-trump-republicans-save-our-bacon-hog-farmers-ranchers-climate/",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "summary": "One provision would cancel California's ban on pork from pigs kept in cramped cages, and another would require country-of-origin labels on beef."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Jensen Huang faces Congress after Trump ‘made the deal’ to restore him. Nvidia gave $25 million to his ballroom",
-      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-      "published_at": "2026-11-28T20:16:34+00:00",
-      "summary": "Nvidia's board brought Huang back on Nov. 23. Now he faces three House committees and a public Senate Banking hearing on export controls and Alice Huang."
+      "title": "States move to tax prediction markets—but face major legal obstacles ahead of looming Supreme Court f",
+      "url": "https://fortune.com/2026/11/29/states-tax-prediction-markets-legal-fight/",
+      "published_at": "2026-11-29T17:00:00+00:00",
+      "summary": "As bettors shift from sportsbooks to prediction markets, states risk losing tax revenue. One levy  on trading fees tops 14%."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The Steelers cut Aaron Rodgers. They still owe him about $8.56 million",
-      "url": "https://fortune.com/2026/11/28/steelers-aaron-rodgers-contract-money-owed-net-worth/",
-      "published_at": "2026-11-28T19:10:26+00:00",
-      "summary": "Pittsburgh still owes Aaron Rodgers $8.56 million after his release, unless it challenges the guarantee, and his career NFL pay sits near $417 million."
+      "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
+      "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
+      "published_at": "2026-11-30T00:10:44+00:00",
+      "summary": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "After the ‘Black October’ hacking spree, another wave of cyberattacks tests the West’s digital foundations as military and spy agencies are targeted",
-      "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
-      "published_at": "2026-11-28T18:34:23+00:00",
-      "summary": "Sources told Reuters on Friday that hackers broke into Cloud One, the U.S. Air Force's flagship cloud computing platform."
+      "title": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
+      "url": "https://fortune.com/2026/11/29/chinese-military-buildup-peace-disease-defense-spending-weapons-combat-experience-training/",
+      "published_at": "2026-11-29T22:43:32+00:00",
+      "summary": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Lauren C. Templeton’s 3 rules for ‘maximum pessimism’ investing",
-      "url": "https://fortune.com/2026/11/28/lauren-c-templetons-3-rules-for-maximum-pessimism-investing/",
-      "published_at": "2026-11-28T15:00:00+00:00",
-      "summary": "The hedge fund manager treats a market crash as an opportunity for a “shopping spree.”"
+      "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
+      "url": "https://fortune.com/2026/11/29/wealth-taxes-california-billionaire-prop-40-florida-property-taxes-amendment-3/",
+      "published_at": "2026-11-29T20:11:21+00:00",
+      "summary": "“As someone who never met a tax he didn’t want to cut, let me be clear: the laws of economics remain undefeated, and there is still no such thing as a free lunch.”"
+    },
+    {
+      "source": "VentureBeat",
+      "lang": "en",
+      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
+      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+      "published_at": "2026-11-30T01:00:00+00:00",
+      "summary": "<p>VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.</p><p><a href=\"https://venturebeat.com/orchestration/"
+    },
+    {
+      "source": "VentureBeat",
+      "lang": "en",
+      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "published_at": "2026-11-29T22:00:00+00:00",
+      "summary": "<p>Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.</p><p><a href=\"https://venturebeat.co"
     }
   ]
 }

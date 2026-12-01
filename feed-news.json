@@ -1,151 +1,215 @@
 {
-  "updated_at": "2026-11-30T09:43:55.569333+00:00",
+  "updated_at": "2026-12-01T17:14:33.375801+00:00",
   "period_hours": 24,
-  "article_count": 18,
+  "article_count": 26,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "published_at": "2026-12-01T16:15:38+00:00",
+      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published_at": "2026-11-29T21:54:57+00:00",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "published_at": "2026-12-01T16:01:24+00:00",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published_at": "2026-11-29T21:29:31+00:00",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "summary": "Disney+ and Hulu have officially come together in one app."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "published_at": "2026-11-29T20:20:12+00:00",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI."
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "published_at": "2026-12-01T15:18:24+00:00",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "published_at": "2026-11-29T19:46:59+00:00",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "published_at": "2026-12-01T15:10:22+00:00",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Trump-backed crypto token takes another dive",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "published_at": "2026-11-29T18:38:49+00:00",
-      "summary": "The WLFI token has fallen more than 90% from its all-time high."
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "summary": "Threads' latest update arond communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "published_at": "2026-11-29T18:00:00+00:00",
-      "summary": "At over $300, the QuietOn are a pricey purchase."
+      "title": "Pure raises $13 million to build a modern market for precious metals",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "published_at": "2026-12-01T14:21:59+00:00",
+      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "published_at": "2026-11-29T17:35:00+00:00",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last."
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+      "published_at": "2026-12-01T14:20:50+00:00",
+      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings."
+    },
+    {
+      "source": "Crunchbase News",
+      "lang": "en",
+      "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+      "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+      "published_at": "2026-12-01T12:00:43+00:00",
+      "summary": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects the company to be re"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
-      "url": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
-      "published_at": "2026-11-30T08:08:00+00:00",
-      "summary": "Tom Eggemeier survived a bruising $10.2 billion private equity buyout and a battered SaaS sector. His bet on \"outcome-based\" AI pricing could redraw the software playbook and he's convinced the humans will be fine."
+      "title": "Palm Beach’s ultrarich want ‘ease of living’ now—so a luxury-hotel billionaire is building the island’s first new condos in 20 years",
+      "url": "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+      "published_at": "2026-12-01T08:01:00+00:00",
+      "summary": "OKO Group and Cain are launching sales at OLIN Palm Beach, 32 oceanfront homes starting at $15 million."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘The bank grew very quickly’: How United Fidelity’s affordable-housing bet became 2026’s biggest bank failure",
-      "url": "https://fortune.com/2026/11/30/united-fidelity-bank-failure-apartment-loans-analysis/",
-      "published_at": "2026-11-30T08:01:00+00:00",
-      "summary": "United Fidelity's apartment loans went from almost no reported problems to 80% nonaccrual in one quarter."
+      "title": "Johns Hopkins Business School professors on the MBA: AI will do the work, but somebody still has to be the boss",
+      "url": "https://fortune.com/2026/12/01/business-education-ai-mba-management-skills-johns-hopkins-carey/",
+      "published_at": "2026-12-01T12:30:00+00:00",
+      "summary": "Be real about B-schools’ best lessons."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Your 2025 income sets your 2027 Medicare premiums, and $1 over the line can cost $1,189",
-      "url": "https://fortune.com/2026/11/30/medicare-premiums-2027-irmaa-2025-income/",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "summary": "CMS set the 2027 standard Part B premium at $209.40. For higher earners, surcharges tied to 2025 tax returns kick in in full at each income threshold, with no phase-in."
+      "title": "‘We may become irrelevant’: SpaceX rival warns Europe it must reduce its reliance on Elon Musk’s rockets",
+      "url": "https://fortune.com/2026/12/01/we-may-become-irrelevant-spacex-rival-warns-europe-it-must-reduce-its-reliance-on-elon-musks-rockets/",
+      "published_at": "2026-12-01T11:53:12+00:00",
+      "summary": "As SpaceX plans to wind down the Falcon 9 and Starlink speeds in Ukraine are throttled, Exploration Company CEO Hélène Huby calls for Europe to improve its own aerospace capabilities."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘If the wrong bill passes, I could lose my market’: Republicans have less than three weeks to give Trump the farm bill he wants",
-      "url": "https://fortune.com/2026/11/30/farm-bill-trump-republicans-save-our-bacon-hog-farmers-ranchers-climate/",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "summary": "One provision would cancel California's ban on pork from pigs kept in cramped cages, and another would require country-of-origin labels on beef."
+      "title": "A ‘Doctor Strange’ moment for AI? AWS VP sees ‘automated reasoning’ as a big breakthrough in agentic trust",
+      "url": "https://fortune.com/2026/12/01/aws-greenlight-automated-reasoning-ai-agents-shawn-bice-doctor-strange/",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "summary": "AWS’s new Greenlight promises to mathematically prove an AI agent can’t break its rules. Shawn Bice says it’s the foundation agents have been missing."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "States move to tax prediction markets—but face major legal obstacles ahead of looming Supreme Court f",
-      "url": "https://fortune.com/2026/11/29/states-tax-prediction-markets-legal-fight/",
-      "published_at": "2026-11-29T17:00:00+00:00",
-      "summary": "As bettors shift from sportsbooks to prediction markets, states risk losing tax revenue. One levy  on trading fees tops 14%."
+      "title": "Jensen Huang’s family ties to Nvidia: A $9.2 billion foundation, two director-level kids, and a VP son-in-law",
+      "url": "https://fortune.com/2026/12/01/jensen-huang-children-family-nvidia-compensation/",
+      "published_at": "2026-12-01T16:26:23+00:00",
+      "summary": "As Huang returns as CEO, Nvidia's proxy shows his children earned $2.55 million in fiscal 2026. The company says he had no role in setting their pay."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
-      "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
-      "published_at": "2026-11-30T00:10:44+00:00",
-      "summary": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday."
+      "title": "Anthropic CEO asks new hires to tell rival companies why they turned them down: ‘After that’s happened five times, the other company gets really sick of it’",
+      "url": "https://fortune.com/2026/12/01/anthropic-ceo-dario-amodei-asks-new-hires-tell-others-why-they-turned-them-down-tech-talent-battles-amid-safety-concerns/",
+      "published_at": "2026-12-01T15:47:41+00:00",
+      "summary": "Anthropic’s IPO minted hundreds of millionaires, but Dario Amodei wants new hires focused on more than money—and telling rivals why they chose Anthropic."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
-      "url": "https://fortune.com/2026/11/29/chinese-military-buildup-peace-disease-defense-spending-weapons-combat-experience-training/",
-      "published_at": "2026-11-29T22:43:32+00:00",
-      "summary": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said."
+      "title": "Etsy’s CEO rewrote its AI rules after sellers walked out. Some aren’t coming back for the holidays",
+      "url": "https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/",
+      "published_at": "2026-12-01T15:26:23+00:00",
+      "summary": "Longtime Etsy sellers are weighing the cost of walking away from the marketplace that helped them make a living."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
-      "url": "https://fortune.com/2026/11/29/wealth-taxes-california-billionaire-prop-40-florida-property-taxes-amendment-3/",
-      "published_at": "2026-11-29T20:11:21+00:00",
-      "summary": "“As someone who never met a tax he didn’t want to cut, let me be clear: the laws of economics remain undefeated, and there is still no such thing as a free lunch.”"
+      "title": "Billionaire Mark Cuban warns workers who push back on AI they’ll be ‘stuck at the office’ while their tech-savvy peers get more work-life balance",
+      "url": "https://fortune.com/2026/12/01/billionaire-mark-cuban-warns-workers-push-back-on-ai-stuck-at-the-office-tech-savvy-peers-more-work-life-balance/",
+      "published_at": "2026-12-01T15:32:34+00:00",
+      "summary": "Nearly a third of Gen Zers rank work-life balance as the most important aspect of work. “Shark Tank” investing icon Mark Cuban says AI will provide it."
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "published_at": "2026-11-30T01:00:00+00:00",
-      "summary": "<p>VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.</p><p><a href=\"https://venturebeat.com/orchestration/"
+      "title": "AI agents can now personalize your brand's website for every customer while they browse with Netomi's ADX Studio",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-can-now-personalize-your-brands-website-for-every-customer-while-they-browse-with-netomis-adx-studio",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "summary": "<p>Enterprises are racing to deploy AI agents: 60% of organizations adopted a first, additional or replacement agent platform over the past year, according to VentureBeat Intelligence’s October VB Pulse survey, and McKinsey found that 40% of billion-dollar enterprises are now scaling agents in at le"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
-      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
-      "published_at": "2026-11-29T22:00:00+00:00",
-      "summary": "<p>Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.</p><p><a href=\"https://venturebeat.co"
+      "title": "AI agents make the strongest case yet for hybrid cloud",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
+      "published_at": "2026-12-01T00:44:26+00:00",
+      "summary": "<p>The next phase of agentic AI will require more deliberate decisions about what to automate, which models to use and where those models should run. My discussion with Carsten Thoma, president and executive chairman of Celonis, brought those decisions together around a practical question: Does the"
+    },
+    {
+      "source": "VentureBeat",
+      "lang": "en",
+      "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "published_at": "2026-11-30T19:13:34+00:00",
+      "summary": "<p>Anthropic is giving its safety teams at least six more weeks before it starts training its next frontier AI model. The company had planned to begin pretraining in November but pushed the work to January 2027 at the earliest, CEO Dario Amodei said Monday. Anthropic wants more time to secure the mo"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "published_at": "2026-12-01T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "published_at": "2026-12-01T10:25:16+00:00",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "published_at": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most"
     }
   ]
 }

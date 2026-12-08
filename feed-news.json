@@ -1,135 +1,159 @@
 {
-  "updated_at": "2026-12-07T09:42:08.839547+00:00",
+  "updated_at": "2026-12-08T11:47:53.580758+00:00",
   "period_hours": 24,
-  "article_count": 16,
+  "article_count": 19,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "published_at": "2026-12-06T21:42:49+00:00",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "published_at": "2026-12-06T21:03:40+00:00",
-      "summary": "This was probably inevitable."
+      "title": "Move other lithium-ion. Thermal batteries are heating up.",
+      "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "published_at": "2026-12-06T20:29:22+00:00",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published_at": "2026-12-07T23:21:34+00:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "published_at": "2026-12-06T17:05:00+00:00",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "published_at": "2026-12-07T21:52:18+00:00",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "published_at": "2026-12-06T16:32:36+00:00",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "published_at": "2026-12-06T16:00:00+00:00",
-      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out."
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "published_at": "2026-12-07T19:56:22+00:00",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "published_at": "2026-12-07T18:39:09+00:00",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The music industry is slowly making peace with AI. It just wants to be paid fairly",
-      "url": "https://fortune.com/2026/12/07/music-industry-ai-paid-fairly/",
-      "published_at": "2026-12-07T09:07:11+00:00",
-      "summary": "Generative AI is inundating users with cheap content, including AI-generated microdramas, feature films and songs."
+      "title": "Why AI’s future may belong to the ‘dogged builders’",
+      "url": "https://fortune.com/2026/12/08/fortune-brainstorm-ai-future-dogged-builders/",
+      "published_at": "2026-12-08T10:46:22+00:00",
+      "summary": "Also: All the news and watercooler chat from Fortune."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Lululemon has a Chip Wilson problem, and there’s no easy fix",
-      "url": "https://fortune.com/2026/12/07/lululemon-ceo-founder-chip-wilson-women-thailand-children/",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "summary": "The Lululemon founder's latest remarks about women show how little a company can do when its former leader becomes a liability."
+      "title": "Time flies when you’re in the office",
+      "url": "https://fortune.com/2026/12/08/return-to-office-free-food-flies-business-school/",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "summary": "Free food lured faculty back. So did the flies."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Warren Buffett built one of the world’s greatest fortunes but didn’t live to see the ‘Buffett Rule’ make millionaires pay more taxes",
-      "url": "https://fortune.com/2026/12/07/warren-buffett-death-billionaire-fortune-buffett-rule-barack-obama-millionaire-minimum-tax-capital-gains-wealth-inequality/",
-      "published_at": "2026-12-07T07:30:00+00:00",
-      "summary": "Buffett supported a 30% minimum tax on America’s highest earners."
+      "title": "I worked for Obama’s NSC and spent years with Madeleine Albright. It’s time for companies to professionalize their approach to geopolitics",
+      "url": "https://fortune.com/2026/12/08/companies-geopolitics-boardroom-nvidia-export-controls/",
+      "published_at": "2026-12-08T10:30:00+00:00",
+      "summary": "Hiring famous names is no substitute for real muscle."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "A farmer shortage is forcing more automation in agriculture—but there’s a dearth of workers to fix the new equipment filling those labor gaps",
-      "url": "https://fortune.com/2026/12/07/america-farmer-shortage-causing-automation-mechanic-trade-worker-shortage/",
-      "published_at": "2026-12-07T07:00:00+00:00",
-      "summary": "“The technologies complement the tasks that workers do,” one economist said. “They do not necessarily replace them altogether, so you need both.”"
+      "title": "Wall Street’s 2027 IPO outlook: More deals, no boom",
+      "url": "https://fortune.com/2026/12/08/wall-street-2027-ipo-outlook-more-deals-no-boom/",
+      "published_at": "2026-12-08T10:19:21+00:00",
+      "summary": "At Fortune’s Brainstorm AI conference, experts warned not to expect a ‘watershed’ year."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing and the Fed’s last meeting of the year",
-      "url": "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/",
-      "published_at": "2026-12-07T02:53:41+00:00",
-      "summary": "Nasdaq and other big U.S. exchanges will keep markets open from Sunday night through Friday evening, with just a one-hour break each day."
+      "title": "Elon Musk urges parents to claim their kids’ Trump Accounts: ‘Hoping to be able to distribute the first SpaceX shares within a week or so’",
+      "url": "https://fortune.com/2026/12/08/musk-spacex-shares-trump-accounts-within-week/",
+      "published_at": "2026-12-08T09:13:00+00:00",
+      "summary": "SpaceX and Musk pledged one share each per active account, worth about $255 a child at last month's price. SpaceX hasn't said whether unclaimed accounts count."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Wall Street is worried the Fed is about to wreck the economy because it’s relying on old data — ‘the facts have shifted significantly’",
-      "url": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
-      "published_at": "2026-12-06T22:55:13+00:00",
-      "summary": "Raising rates based on backward-looking data will \"slow the very investment that keeps inflation down.\""
+      "title": "Stealth wealth’s new extreme: The ultrarich are paying tailors to remove Tom Ford and Prada logos from clothes they just bought",
+      "url": "https://fortune.com/2026/12/08/stealth-wealth-tailors-remove-designer-logos/",
+      "published_at": "2026-12-08T09:08:00+00:00",
+      "summary": "Some wealthy clients pay tailors to remove Tom Ford zipper pulls and Prada buttons, a discreet habit that leaves luxury houses with an awkward branding problem."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Iran admits the U.S. blockade is ‘more hostile, more vicious and more ugly’ than war, while both sides wait to see who will run out of money first",
-      "url": "https://fortune.com/2026/12/06/iran-economy-us-blockade-oil-revenue-pentagon-budget-war-funds-congress/",
-      "published_at": "2026-12-06T19:54:51+00:00",
-      "summary": "\"The last drops of Iranian oil that were outside the blockade will be gone, meaning they have no income from oil for the first time in 47 years.\""
+      "title": "Twitter’s forgotten cofounder named the company and was fired the same year. His 1% stake could have been worth $110 million",
+      "url": "https://fortune.com/2026/12/08/noah-glass-twitter-cofounder-stake-elon-musk-buyout/",
+      "published_at": "2026-12-08T08:02:00+00:00",
+      "summary": "Noah Glass was out months after naming Twitter. A UBC finance professor modeled what his stake would have fetched at Elon Musk's $54.20-a-share buyout."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Trump claimed Nvidia’s Jensen Huang was ‘exonerated’ but AG Blanche leaves open the possibility of charges if criminal evidence comes out later",
-      "url": "https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/",
-      "published_at": "2026-12-06T17:52:44+00:00",
-      "summary": "\"If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged.\""
+      "title": "The hottest new job pays over $200k to stop AI doing ‘something dumb’—Walmart even offered $416K for an AI ethics director",
+      "url": "https://fortune.com/2026/12/08/job-pays-over-200k-six-figure-salary-to-stop-ai-going-rogue-doing-something-dumb-walmart-ai-ethics-director/",
+      "published_at": "2026-12-08T08:01:00+00:00",
+      "summary": "Bosses are paying six figure salaries—up to $416K—for people who stop their AI from breaking the law, leaking data or embarrassing the brand."
     },
     {
-      "source": "VentureBeat",
+      "source": "MIT Tech Review",
       "lang": "en",
-      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
-      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
-      "published_at": "2026-12-06T23:00:00+00:00",
-      "summary": "<p>Fifty-seven percent of enterprises have watched an AI agent be confidently wrong, according to VentureBeat's own survey of 101 companies this year. I would guess the real number is higher, because the wrong answers that matter are the ones nobody reports. Someone asks, gets a confident answer, ac"
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "published_at": "2026-12-08T09:40:15+00:00",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s"
     },
     {
-      "source": "VentureBeat",
+      "source": "MIT Tech Review",
       "lang": "en",
-      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
-      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
-      "published_at": "2026-12-06T17:00:00+00:00",
-      "summary": "<p>For two years, recursive self-improvement (RSI) sat in a strange corner of the AI conversation — alignment researchers argued about it, product teams ignored it, investors filed it under AGI timelines. That gap, however, is closing faster than most people imagined.</p><p><a href=\"https://ventureb"
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "published_at": "2026-12-07T18:28:21+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "published_at": "2026-12-07T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he"
     }
   ]
 }

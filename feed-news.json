@@ -1,215 +1,191 @@
 {
-  "updated_at": "2026-12-09T12:35:03.118268+00:00",
+  "updated_at": "2026-12-10T15:14:30.216079+00:00",
   "period_hours": 24,
-  "article_count": 26,
+  "article_count": 23,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-      "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-      "published_at": "2026-12-09T12:15:01+00:00",
-      "summary": "Spotify is proposing structural changes that may impact 250 roles next year"
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We"
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-      "published_at": "2026-12-09T10:00:00+00:00",
-      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain."
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "published_at": "2026-12-10T13:00:08+00:00",
+      "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "published_at": "2026-12-08T23:54:44+00:00",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published_at": "2026-12-08T23:06:51+00:00",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "published_at": "2026-12-08T22:54:27+00:00",
-      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear."
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Vevo is shutting down in 2027",
-      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "published_at": "2026-12-08T21:26:35+00:00",
-      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels."
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published_at": "2026-12-10T00:38:14+00:00",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
-      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-      "published_at": "2026-12-08T21:20:00+00:00",
-      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away."
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published_at": "2026-12-09T22:26:39+00:00",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
-      "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
-      "published_at": "2026-12-09T12:00:53+00:00",
-      "summary": "Foundational AI, robotics and aerospace were standout industries for venture investment in 2026, with funding to those sectors more than doubling and in the case of the first example, more than tripling, Crunchbase data shows."
+      "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+      "url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "published_at": "2026-12-10T13:00:05+00:00",
+      "summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
-      "url": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
-      "published_at": "2026-12-09T12:00:47+00:00",
-      "summary": "A company can be worth backing even when the next chapter looks different from the one in the original investment memo. One of the best things a venture partner can do now is help founders see options they couldn’t see from inside the business."
+      "title": "Public Companies Spent Record Sums Buying Startups This Year",
+      "url": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
+      "published_at": "2026-12-10T12:00:31+00:00",
+      "summary": "Public companies are putting unprecedented sums into startup acquisitions this year, Crunchbase data shows."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
-      "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "published_at": "2026-12-08T15:00:32+00:00",
-      "summary": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed to help businesses de"
+      "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
+      "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
+      "published_at": "2026-12-10T12:00:04+00:00",
+      "summary": "Venture spent 2026 betting that bigger is safer. In 2027, it finds out what happens when everything rides on one outcome, writes SC Moatti of Mighty Capital."
+    },
+    {
+      "source": "Crunchbase News",
+      "lang": "en",
+      "title": "Quantum Startup Funding Hits All-Time High",
+      "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+      "published_at": "2026-12-09T19:33:00+00:00",
+      "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That’s up more than 60% from the previous record set in 2025."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "America is spending $3.5 billion a day in interest on the national debt—and Trump’s grand plan for tariff revenues doesn’t even cover 20% of the cost",
-      "url": "https://fortune.com/2026/12/09/america-budget-deficit-interest-national-debt-tariffs-costs/",
-      "published_at": "2026-12-09T11:54:12+00:00",
-      "summary": "The CBO reported that tariff and customs duties—the potential silver bullet for the entire national debt burden—brought in just $39 billion across the first two months of FY27."
+      "title": "The Fed’s latest rate hike puts CFOs’ 2027 budgets to the test",
+      "url": "https://fortune.com/2026/12/10/the-fed-latest-rate-hike-puts-cfo-2027-budgets-to-the-test/",
+      "published_at": "2026-12-10T13:39:13+00:00",
+      "summary": "An EY corporate finance expert explains which assumption CFOs should revisit first."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The DOJ is circling Nvidia: Indictments and U.S. intelligence investigation pressure the company as it rushes to meet 10-Q deadline",
-      "url": "https://fortune.com/2026/12/09/doj-nvidia-indictments-intelligence-investigation-10-q-deadline/",
-      "published_at": "2026-12-09T11:33:40+00:00",
-      "summary": "Everything you need to know before you reach the office this morning."
+      "title": "McKinsey sees $12 trillion up for grabs in the AI economy, and it’s not all the ‘deflation’ that Sam Altman talks about",
+      "url": "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
+      "published_at": "2026-12-10T05:01:00+00:00",
+      "summary": "Innovators have historically kept about 2% of the value they created. McKinsey says consumers will be the primary beneficiary of AI’s $12 trillion."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Sorry, my AI wrote that’: The new workplace excuse two CEOs can’t agree on",
-      "url": "https://fortune.com/2026/12/09/ai-agent-accountability-blame-mike-cannon-brookes-aaron-levie/",
-      "published_at": "2026-12-09T10:20:26+00:00",
-      "summary": "Also: All the news and watercooler chat from Fortune."
+      "title": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’",
+      "url": "https://fortune.com/2026/12/10/kevin-warsh-housing-market-american-dream-wrong-direction/",
+      "published_at": "2026-12-10T13:31:39+00:00",
+      "summary": "\"Housing wealth is an important part of the American Dream, and the housing markets have been going in the wrong direction for quite some time,\" Warsh said this week."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Exclusive: Exa, the search engine built for AI agents, raises $500 million Series D",
-      "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
-      "published_at": "2026-12-09T11:28:21+00:00",
-      "summary": "The fresh raise brings the startup's valuation to an eye-watering $7 billion."
+      "title": "I help food companies adapt to climate change. They need to understand how farmers make their money before spending their own",
+      "url": "https://fortune.com/2026/12/10/food-companies-climate-adaptation-farmers-economics-pur-daniel-klier/",
+      "published_at": "2026-12-10T13:30:00+00:00",
+      "summary": "Why a coffee farmer turned down 2,500 trees"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "$71 trillion in the room: Abu Dhabi Finance Week reinforces emirate’s bid to become a global financial hub",
-      "url": "https://fortune.com/2026/12/09/71-trillion-in-the-room-abu-dhabi-finance-week-reinforces-emirates-bid-to-become-a-global-financial-hub/",
-      "published_at": "2026-12-09T11:03:41+00:00",
-      "summary": "In this week’s Fortune Gulf Brief."
+      "title": "Current price of oil as of December 10, 2026",
+      "url": "https://fortune.com/article/price-of-oil-12-10-2026/",
+      "published_at": "2026-12-10T13:15:00+00:00",
+      "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Senators Bob Kerrey and John Danforth’s message to Congress: First, fix Social Security and Medicare",
-      "url": "https://fortune.com/2026/12/09/social-security-medicare-insolvency-congress-new-programs-kerrey-danforth/",
-      "published_at": "2026-12-09T11:00:00+00:00",
-      "summary": "In 1994-95, we led the Bipartisan Commission on Entitlement and Tax Reform. Our panel never agreed on a single plan."
+      "title": "Exclusive: DeepMind veteran’s Latent Labs unveils Latent-X3 for more selective antibody design, signs AbbVie partnership",
+      "url": "https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "summary": "Latent Labs’ laboratory results point toward designing drugs that recognize their intended targets while avoiding similar ones. Its new pharmaceutical partner AbbVie will get access to the technology and exclusive models."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "1.2 million boomers are sitting on $476 billion of homes in America’s hottest housing markets, and inventory is 45% below 2019",
-      "url": "https://fortune.com/2026/12/09/realtor-com-top-housing-markets-2027-boomers-inventory-syracuse-rochester-hartford/",
-      "published_at": "2026-12-09T11:00:00+00:00",
-      "summary": "Realtor.com’s top 10 markets for 2027 are forecast to see prices rise 7.2%, six times the national rate, because the owners aren’t selling."
+      "title": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
+      "url": "https://fortune.com/2026/12/10/can-the-unicredit-commerzbank-deal-create-the-first-successful-pan-european-bank/",
+      "published_at": "2026-12-10T12:45:57+00:00",
+      "summary": "UniCredit's takeover of Commerzbank breaks new ground and could open the door to more cross-border deals. But unfinished reforms and Wall Street's head start mean Europe still has work to do."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Wall Street executives descend on Abu Dhabi as finance firms deepen their Gulf bets",
-      "url": "https://fortune.com/2026/12/09/wall-street-executives-descend-on-abu-dhabi-as-finance-firms-deepen-their-gulf-bets/",
-      "published_at": "2026-12-09T10:51:05+00:00",
-      "summary": "Despite a year of war and economic disruption, there was continued confidence in the region’s economic prospects among finance chiefs at Abu Dhabi Finance Week."
+      "title": "Jeff Bezos has just invested in Liverpool FC—the highest-earning soccer club in the Premier League. Here’s how Hannah Pym plans to make the club even bigger",
+      "url": "https://fortune.com/2026/12/10/jeff-bezos-invested-liverpool-fc-highest-earning-soccer-club-premier-league-hannah-pym/",
+      "published_at": "2026-12-10T10:28:37+00:00",
+      "summary": "England’s Premier League is the world’s richest soccer league. Liverpool FC, a 20-time league champion, generated $915 million in revenue in the 2024–25 season"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "AI-assisted attacks breached 3 companies, likely through a flaw fixed weeks earlier. When can CISOs afford to delay a patch?",
-      "url": "https://venturebeat.com/security/ai-assisted-attacks-breached-3-companies-likely-through-a-flaw-fixed-weeks-earlier-when-can-cisos-afford-to-delay-a-patch",
-      "published_at": "2026-12-08T21:13:31+00:00",
-      "summary": "<p>As Microsoft’s December Patch Tuesday updates land, Cobalt CISO Andrew Obadiaru is reassessing how long his team can afford to wait before deploying security patches in response to AI-assisted attacks. His team already automates patching wherever it is safe to do so.</p><p><a href=\"https://ventur"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API",
-      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
-      "published_at": "2026-12-08T19:58:47+00:00",
-      "summary": "<p>Google’s AI division Google DeepMind today released Nano Banana 3, its most precise AI image generation and editing model to date, alongside a redesigned visual editing interface in the Gemini app.</p><p><a href=\"https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-sp"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
-      "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
-      "published_at": "2026-12-08T18:51:10+00:00",
-      "summary": "<p>Meta, the giant social networking parent company of Facebook, Instagram, and WhatsApp, among others, today released Muse Ember 1.1, its updated lightweight multimodal AI model — boasting improved coding, agentic, and document-reading scores while cutting estimated benchmark costs per task roughly"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "AI safety scores offer little clue about whether models will follow company policy",
-      "url": "https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "summary": "<p>Presented by Anaconda</p><p><a href=\"https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy\">Read more</a></p>"
+      "title": "Gemini 4 Neon is gaining ground with developers, but Claude led Gemini 58% to 5% for coding in VB's November surveys",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "published_at": "2026-12-09T22:30:23+00:00",
+      "summary": "<p>Google's release of Gemini 4 Neon is putting new competitive pressure on Anthropic. Its Claude models held a commanding lead in enterprise coding in November, according to new research from VentureBeat Intelligence.</p><p><a href=\"https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-gro"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t"
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "published_at": "2026-12-10T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "published_at": "2026-12-08T15:54:39+00:00",
-      "summary": ""
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "published_at": "2026-12-08T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b"
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’"
     }
   ]
 }

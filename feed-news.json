@@ -1,151 +1,183 @@
 {
-  "updated_at": "2026-12-14T15:29:44.532047+00:00",
+  "updated_at": "2026-12-15T20:10:02.692969+00:00",
   "period_hours": 24,
-  "article_count": 18,
+  "article_count": 22,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published_at": "2026-12-13T21:51:05+00:00",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published_at": "2026-12-15T19:48:51+00:00",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "published_at": "2026-12-13T20:00:00+00:00",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft."
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "published_at": "2026-12-15T18:55:14+00:00",
+      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published_at": "2026-12-13T19:33:17+00:00",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "published_at": "2026-12-15T18:44:04+00:00",
+      "summary": "The fund will value Stripe at $159 billion."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "published_at": "2026-12-13T18:46:34+00:00",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate."
+      "title": "Tesla gets green light to sell its assisted driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "published_at": "2026-12-15T17:25:56+00:00",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "published_at": "2026-12-13T17:05:00+00:00",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "published_at": "2026-12-15T16:50:53+00:00",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "published_at": "2026-12-15T16:07:47+00:00",
+      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published_at": "2026-12-15T15:11:14+00:00",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+    },
+    {
+      "source": "TechCrunch",
+      "lang": "en",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "published_at": "2026-12-15T15:02:42+00:00",
+      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-      "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-      "published_at": "2026-12-14T12:00:45+00:00",
-      "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace companies in our an"
+      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "published_at": "2026-12-15T19:09:00+00:00",
+      "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to ag"
+    },
+    {
+      "source": "Crunchbase News",
+      "lang": "en",
+      "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "published_at": "2026-12-15T12:00:50+00:00",
+      "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "China summons GM after CEO Mary Barra backs a U.S. car ban, leaving the automaker caught between Washington and Beijing",
-      "url": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/",
-      "published_at": "2026-12-14T14:28:10+00:00",
-      "summary": "Beijing’s warning comes days after the House passed a bill to bar Chinese vehicles through 2042, even as GM relies on China as an export hub."
+      "title": "What is it like running a Fortune 500 business? How HP’s DACH chief is navigating ‘RAMageddon’",
+      "url": "https://fortune.com/2026/12/15/fortune-500-business-hp-dach-region/",
+      "published_at": "2026-12-15T15:15:03+00:00",
+      "summary": "Over the past few months, Fortune has spoken with senior HP leaders to understand how the company is evolving—from innovation and culture to customer engagement and the future of work."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Gen Z’s budget festival Breakaway drew 400,000 fans and is valued in the hundreds of millions. Now it’s building a label, studio, and brand business",
-      "url": "https://fortune.com/2026/12/14/gen-z-budget-festival-breakaway-drew-400000-fans-valued-in-hundreds-of-millions-building-label-studio-brand-business/",
-      "published_at": "2026-12-14T14:30:00+00:00",
-      "summary": "The live music company named former CAA executive Piper Heitzler chief revenue officer as it looks to make money from its young audience year-round, not just on festival weekends."
+      "title": "84% of leaders across the developing world say Trump’s tariffs made the U.S. a worse economic partner, and more see China as top economic power",
+      "url": "https://fortune.com/2026/12/15/84-leaders-developing-world-trump-tariffs-economic-partner-china/",
+      "published_at": "2026-12-15T16:16:14+00:00",
+      "summary": "Even leaders who trust the U.S. rarely call it predictable, ranking it last of 7 powers on that score, as Trump readies a new round of tariffs."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Nvidia’s $60M retention plan reveals how a CEO crisis reshapes power in the C-suite",
-      "url": "https://fortune.com/article/nvidia-retention-plan-ceo-jensen-huang-crisis-reshapes-power-csuite/",
-      "published_at": "2026-12-14T14:28:45+00:00",
-      "summary": "A leadership crisis can give senior executives an unusual degree of influence over their own futures and the company’s."
+      "title": "One in every 11 Coke cans goes back to Berkshire. Today, Coke cut it a $212 million check—a week after appointing Warren Buffett’s son to its board",
+      "url": "https://fortune.com/2026/12/15/coke-coca-cola-warren-buffett-son-howard-dividends-profit/",
+      "published_at": "2026-12-15T19:45:59+00:00",
+      "summary": "Berkshire collected 53 cents on each of its 400 million Coke shares, a payout that adds up to $848 million this year."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "AI can crunch the numbers. It can’t own the outcome",
-      "url": "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo/",
-      "published_at": "2026-12-14T13:55:24+00:00",
-      "summary": "AICPA's CEO Mark Koziel explains why human oversight, strong controls, and new skillsmatteras AI reshapes accounting."
+      "title": "Small businesses have raises ready and jobs open. 88% of hiring owners say no one qualified applies",
+      "url": "https://fortune.com/2026/12/15/small-business-raises-hiring-qualified-workers-nfib/",
+      "published_at": "2026-12-15T09:34:00+00:00",
+      "summary": "Of owners who are hiring, 88% report few or no qualified applicants, as health care costs and a thin skilled-trades pipeline tilt the field toward bigger rivals."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Managers have had a brutal year. Now nearly half of workers think AI is fairer than their boss",
-      "url": "https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai/",
-      "published_at": "2026-12-14T14:05:48+00:00",
-      "summary": "As managers gain more direct reports, here’s what HR leaders should automate and what should stay human."
+      "title": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO",
+      "url": "https://fortune.com/2026/12/15/warren-buffett-secretary-debbie-bosanek-3-million-inheritance/",
+      "published_at": "2026-12-15T19:43:23+00:00",
+      "summary": "Debbie Bosanek, Buffett’s “incredible assistant,” famously paid more than twice her billionaire boss’s tax rate."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Bitcoin’s quantum crisis opens the door to a challenge from privacy coin Zcash",
-      "url": "https://fortune.com/2026/12/14/bitcoin-quantum-encryption-privacy-zcash-fortitude-mining-jaime-leverton/",
-      "published_at": "2026-12-14T13:45:15+00:00",
-      "summary": "Fortitude Mining CEO Jaime Leverton believes Zcash's cred with old-school Bitcoiners is part of its appeal."
+      "title": "Reports that the American Dream has died are greatly exaggerated, according to a new report—in fact, 65% say they’re already achieving it",
+      "url": "https://fortune.com/2026/12/15/american-dream-new-report-school-housing-affordability/",
+      "published_at": "2026-12-15T11:41:27+00:00",
+      "summary": "“Americans are in strong agreement that our country needs to become more meritocratic,” the report reads."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Groceries won’t get cheaper. Congress can still make them more affordable",
-      "url": "https://fortune.com/2026/12/14/grocery-prices-congress-affordability-wages-farm-bill/",
-      "published_at": "2026-12-14T13:30:00+00:00",
-      "summary": "Neither party can roll back grocery prices."
+      "title": "He lived through the Great Depression and World War II—now at 99 years old, he’s just finished his bachelor’s degree: ‘It’s never too late to learn’",
+      "url": "https://fortune.com/2026/12/15/world-war-ii-veteran-college-graduate-university-of-central-florida-ed-cerni-lifelong-learning-career-success/",
+      "published_at": "2026-12-15T15:57:58+00:00",
+      "summary": "Ed Cerni lived through the Great Depression and World War II, but one goal remained unfinished: earning his bachelor’s degree. At 99, he finally did."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’",
+      "url": "https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/",
+      "published_at": "2026-12-15T18:26:09+00:00",
+      "summary": "Clark said the tech sector’s “libertarian streak” is “dangerous to the social contract.”"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "AI-generated pipelines can pass a demo and still put production data at risk",
-      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
-      "published_at": "2026-12-13T22:15:00+00:00",
-      "summary": "<p>Earlier this year I set out to build LawOnSight, an AI product that helps people understand a legal problem in plain language and then find an attorney who actually handles that kind of case. Behind the chat interface sits a data platform: Attorney and firm records pulled from several public sour"
+      "title": "Google unveils Lyria 4 the 'Nano Banana' of music — and it's available for enterprise use",
+      "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
+      "published_at": "2026-12-15T19:40:52+00:00",
+      "summary": "<p>Ever wanted your business to have its own corporate jingle? Here's one I just cooked up in less than 10 minutes for this website/my employer VentureBeat, using Lyria 4, the new music generation and editing AI model launched today by Google DeepMind.</p><p><a href=\"https://venturebeat.com/technolo"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
-      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
-      "published_at": "2026-12-13T16:15:00+00:00",
-      "summary": "<p>Anthropic recently published a concerning study about the influence of AI agents on human decision-making. It was a relatively simple experiment: 50 human experts were asked to make a set of binary decisions. Of course, there was a hook: Each expert was advised by a conversational agent programme"
+      "title": "The workforce intelligence gap holding back your AI strategy",
+      "url": "https://venturebeat.com/technology/the-workforce-intelligence-gap-holding-back-your-ai-strategy",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "summary": "<p>Presented by SAP</p><p><a href=\"https://venturebeat.com/technology/the-workforce-intelligence-gap-holding-back-your-ai-strategy\">Read more</a></p>"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "published_at": "2026-12-14T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research."
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "published_at": "2026-12-15T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "published_at": "2026-12-14T10:00:00+00:00",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st"
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders"
     }
   ]
 }

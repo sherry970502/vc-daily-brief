@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-16T12:13:30.155108+00:00",
+  "updated_at": "2026-12-17T07:02:21.845798+00:00",
   "period_hours": 24,
-  "article_count": 25,
+  "article_count": 27,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "published_at": "2026-12-16T06:45:18+00:00",
-      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected."
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "published_at": "2026-12-16T03:42:00+00:00",
-      "summary": "Muse app will be available only on iOS in India at launch"
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "published_at": "2026-12-17T01:25:21+00:00",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "published_at": "2026-12-16T00:30:00+00:00",
-      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million."
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "published_at": "2026-12-16T00:28:40+00:00",
-      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow."
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "published_at": "2026-12-15T23:48:41+00:00",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "published_at": "2026-12-16T22:40:04+00:00",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "published_at": "2026-12-15T23:35:00+00:00",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "published_at": "2026-12-16T22:30:49+00:00",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "published_at": "2026-12-15T21:34:10+00:00",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "published_at": "2026-12-15T20:49:47+00:00",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "published_at": "2026-12-16T21:51:20+00:00",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027."
     },
     {
       "source": "Crunchbase News",
@@ -76,20 +76,44 @@
       "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with"
     },
     {
-      "source": "Crunchbase News",
+      "source": "Fortune",
       "lang": "en",
-      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
-      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-      "published_at": "2026-12-15T19:09:00+00:00",
-      "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to ag"
+      "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere",
+      "url": "https://fortune.com/2026/12/16/palantir-ceo-alex-karp-hiring-unusually-jagged-candidates-high-talent-bar-multi-billion-dollar-growth/",
+      "published_at": "2026-12-16T15:54:18+00:00",
+      "summary": "“The person who sticks out, who may be better at something, gets fired—especially if they’re telling the truth at all,” billionaire CEO Alex Karp said."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions",
-      "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
-      "published_at": "2026-12-16T11:48:36+00:00",
-      "summary": "Ethereum Institutional’s arrival, a Binance tokenization partnership, and regulatory advances for digital assets underscore Abu Dhabi’s growing ambition to establish itself as a leader in the digital finance landscape."
+      "title": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic",
+      "url": "https://fortune.com/2026/12/16/russian-roulette-attorney-general-25-billion-meta-openai-google-anthropic/",
+      "published_at": "2026-12-16T22:01:19+00:00",
+      "summary": "The four-state lawsuit, led by New Mexico, seeks to put restrictions on the largest AI companies in the world before it's too late."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "South Korea gives every citizen free AI agents, backed by homegrown models in a bid to become an ‘AI powerhouse’",
+      "url": "https://fortune.com/2026/12/16/south-korea-free-ai-agents-homegrown-models/",
+      "published_at": "2026-12-16T13:49:35+00:00",
+      "summary": "Accessible by phone, TV, and KakaoTalk, the “AI for All” rollout aims to reach older citizens—and rival paid foreign tools like ChatGPT."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Despite earning millions and winning three Olympic medals, Lindsey Vonn says she still has no work-life balance: ‘There is no such thing’",
+      "url": "https://fortune.com/2026/12/16/despite-16-million-net-worth-three-olympic-medals-lindsey-vonn-says-she-still-has-no-work-life-balance-routine/",
+      "published_at": "2026-12-16T08:01:00+00:00",
+      "summary": "Skiing has been her job since age 7. Now 42, between brand deals, her foundation, and the gym, the Olympian still rarely takes more than a week off."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Trump and Xi’s ‘false alignment’ makes U.S.-China stability ‘in part fake,’ warns Eurasia Group’s Ian Bremmer",
+      "url": "https://fortune.com/2026/12/16/ian-bremmer-us-china-stability-trump-xi-trade-truce-ai/",
+      "published_at": "2026-12-16T11:53:05+00:00",
+      "summary": "In an interview with Fortune, the Eurasia Group founder says the G20 tariff truce masks deeper clashes over AI, chips, and national security."
     },
     {
       "source": "Fortune",
@@ -97,95 +121,95 @@
       "title": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
       "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/",
       "published_at": "2026-12-16T11:47:16+00:00",
-      "summary": "\"Either they'll default or devalue, and probably they will devalue if they have a choice,\" Dalio said."
+      "summary": "“Either they’ll default or devalue, and probably they will devalue if they have a choice,” Dalio said."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Nvidia’s Huang confesses to undisclosed affairs with a Slovenian and ‘at least one woman from Taiwan’ while holding federal security clearances",
-      "url": "https://fortune.com/2026/12/16/nvidia-jensen-huang-affairs-slovenian-taiwan-security-clearances/",
-      "published_at": "2026-12-16T11:30:19+00:00",
-      "summary": "Everything you need to know before you reach the office this morning."
+      "title": "Insurers are betting big on AI. Here’s where they are seeing gains and changing workflows, from underwriting to claims processing",
+      "url": "https://fortune.com/2026/12/16/insurers-are-betting-big-on-ai-heres-where-they-are-seeing-gains-and-changing-workflows-from-underwriting-to-claims-processing/",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "summary": "Lockton, Acrisure, and Liberty Mutual are among the insurers deploying AI to improve underwriting, claims, and other workflows."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "AI attacks are now inevitable. Blackouts don’t have to be",
-      "url": "https://fortune.com/2026/12/16/ai-cyberattacks-power-grid-blackouts-autonomous-power-systems/",
-      "published_at": "2026-12-16T11:30:00+00:00",
-      "summary": "Keeping our lights on through autonomous power systems"
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "‘When it’s done right, the chair chooses the person’: Sonoco’s next CEO on rising from the night shift",
-      "url": "https://fortune.com/2026/12/16/sonoco-ceo-ernest-haynes-night-shift/",
-      "published_at": "2026-12-16T10:39:00+00:00",
-      "summary": "Also: All the news and watercooler chat from Fortune."
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Want Medicare for All? Start by making health care simpler",
-      "url": "https://fortune.com/2026/12/16/medicare-for-all-health-care-complexity-no-surprises-act/",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "summary": "Congress keeps adding programs to fix health care."
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Dave Ramsey says Gen Z men are ‘getting destroyed’ by sports betting coming ‘straight through TikTok’",
-      "url": "https://fortune.com/2026/12/16/dave-ramsey-gen-z-sports-betting-social-media-holiday-debt/",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "summary": "Bank of America data shows Gen Z and millennials drove 88% of online betting in July, as Ramsey advises to \"stay away from other people’s sizzle reels.\""
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Follow the Oracle of Omaha: Warren Buffett was a big believer in homeownership",
-      "url": "https://fortune.com/2026/12/16/warren-buffett-homeownership-buy-a-home-stocks-gen-z/",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "summary": "Owning a home still offers many benefits"
+      "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "published_at": "2026-12-16T20:25:56+00:00",
+      "summary": "A revenue shortfall, heavy cash burn, and a misfired model are weighing on OpenAI's fundraising as investors favor its newly public rival, Anthropic."
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "A compromised software updater kept delivering malware after antivirus quarantined it. Microsoft suspects attackers used AI agents",
-      "url": "https://venturebeat.com/security/a-compromised-software-updater-kept-delivering-malware-after-antivirus-quarantined-it-microsoft-suspects-attackers-used-ai-agents",
-      "published_at": "2026-12-15T23:05:06+00:00",
-      "summary": "<p>Attackers who breached the hosting service behind DEUTZ's engine-diagnostics updater used it to push a credential stealer to &quot;over a thousand devices across hundreds of enterprises,&quot; Microsoft wrote Dec. 14. DEUTZ is a German industrial engine manufacturer. Service technicians use its S"
+      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+      "published_at": "2026-12-17T02:57:26+00:00",
+      "summary": "<p>The social networking and advertising giant Meta today introduced Muse Video 2 and Muse Image 2, a pair of generative AI models that give businesses and independent filmmakers alike the ability to turn a photograph, a sketch or even a rough computer animation into as much as 30 seconds of video,"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
-      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
-      "published_at": "2026-12-15T21:43:00+00:00",
-      "summary": "<p>Nvidia is jumping into the rapidly expanding category of AI decision models today with the debut of the open source Nemotron 3.5 Decision model.</p><p><a href=\"https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision\">Re"
+      "title": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "published_at": "2026-12-17T00:35:34+00:00",
+      "summary": "<p>In November, security firm StepSecurity found that background traffic from just four clients was enough to stop a published exploit for a critical NGINX vulnerability. The exploit also failed with 16 clients. The firm tested each condition once.</p><p><a href=\"https://venturebeat.com/security/ope"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-      "url": "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
-      "published_at": "2026-12-15T21:14:13+00:00",
-      "summary": "<p>It seems as though every week, a new, powerful, capable large language model (LLM) launches — leaving enterprises scrambling to assess whether or not it is worth upgrading their pipelines and workflows to take advantage of the new capabilities and or cost-savings.</p><p><a href=\"https://venturebe"
+      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "summary": "<p>“I’m bulletproof, nothing to lose … I am Titanium.”</p><p><a href=\"https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours\">Read more</a></p>"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "Google unveils Lyria 4 the 'Nano Banana' of music — and it's available for enterprise use",
-      "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
-      "published_at": "2026-12-15T19:40:52+00:00",
-      "summary": "<p>Ever wanted your business to have its own corporate jingle? Here's one I just cooked up in less than 10 minutes for this website/my employer VentureBeat, using Lyria 4, the new music generation and editing AI model launched today by Google DeepMind.</p><p><a href=\"https://venturebeat.com/technolo"
+      "title": "IT performance in 2027 will take more than faster ticket resolution to measure",
+      "url": "https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "summary": "<p>Presented by JumpCloud</p><p><a href=\"https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure\">Read more</a></p>"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "The workforce intelligence gap holding back your AI strategy",
-      "url": "https://venturebeat.com/technology/the-workforce-intelligence-gap-holding-back-your-ai-strategy",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "summary": "<p>Presented by SAP</p><p><a href=\"https://venturebeat.com/technology/the-workforce-intelligence-gap-holding-back-your-ai-strategy\">Read more</a></p>"
+      "title": "100% or it isn’t governance: Inside the first McKnight Agent Trust Index Benchmark",
+      "url": "https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "summary": "<p>Presented by EnterpriseDB</p><p><a href=\"https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark\">Read more</a></p>"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "published_at": "2026-12-16T14:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "published_at": "2026-12-16T13:30:00+00:00",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home."
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "published_at": "2026-12-16T13:00:00+00:00",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m"
     },
     {
       "source": "MIT Tech Review",
@@ -194,14 +218,6 @@
       "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
       "published_at": "2026-12-16T10:00:00+00:00",
       "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "published_at": "2026-12-15T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti"
     }
   ]
 }

@@ -1,183 +1,199 @@
 {
-  "updated_at": "2026-12-18T06:26:05.169618+00:00",
+  "updated_at": "2026-12-19T06:02:32.034301+00:00",
   "period_hours": 24,
-  "article_count": 22,
+  "article_count": 24,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published_at": "2026-12-18T01:32:25+00:00",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published_at": "2026-12-19T02:45:00+00:00",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "published_at": "2026-12-19T01:10:18+00:00",
+      "summary": "The dire wolf story is coming apart."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "published_at": "2026-12-17T22:55:45+00:00",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area."
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "published_at": "2026-12-17T22:16:36+00:00",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "published_at": "2026-12-18T22:30:13+00:00",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "published_at": "2026-12-17T21:03:48+00:00",
-      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer."
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "published_at": "2026-12-17T20:58:38+00:00",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "published_at": "2026-12-17T20:52:29+00:00",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "published_at": "2026-12-18T19:29:10+00:00",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "published_at": "2026-12-18T17:04:15+00:00",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "Why This VC Plans His Exit Before He Even Invests",
-      "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
-      "published_at": "2026-12-17T12:00:51+00:00",
-      "summary": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company."
+      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "published_at": "2026-12-18T20:53:14+00:00",
+      "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more."
+    },
+    {
+      "source": "Crunchbase News",
+      "lang": "en",
+      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "published_at": "2026-12-18T12:00:56+00:00",
+      "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "He lived at Elon Musk’s xAI office for 4 months to build Grok. Now he claims safety warnings got him fired",
-      "url": "https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/",
-      "published_at": "2026-12-18T05:11:58+00:00",
-      "summary": "Devin Kim’s testimony resurfaced in a multi-state lawsuit demanding top U.S. and Chinese firms pause high-risk AI development."
+      "title": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China",
+      "url": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/",
+      "published_at": "2026-12-18T22:33:12+00:00",
+      "summary": "“That’s a rule we’re working on. I think you’ll see that over the next month.”"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Banning Chinese cars for 15 years won’t fix Detroit’s real problem—and may leave it further behind, says auto analyst",
-      "url": "https://fortune.com/2026/12/17/congress-ban-chinese-cars-us-automakers-detroit/",
-      "published_at": "2026-12-18T04:47:35+00:00",
-      "summary": "Congress just passed a bill blocking Chinese vehicles until 2042, but Hyundai, Toyota, and U.S. tech giants are already closing in."
+      "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
+      "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
+      "published_at": "2026-12-18T18:17:49+00:00",
+      "summary": "“It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.”"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath",
-      "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
-      "published_at": "2026-12-17T19:43:10+00:00",
-      "summary": "Court filings give a new account of who got the order to stop testing and what OpenAI let outside investigators see after the breach."
+      "title": "Howard Lutnick gives Jensen Huang a $300 billion day—and Trump more headaches in Congress",
+      "url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/",
+      "published_at": "2026-12-18T16:09:08+00:00",
+      "summary": "Lutnick told senators Nvidia’s CEO shouldn’t be indicted, and the stock jumped 11.75%. The same day, Congress overrode Trump’s Epstein veto 415–5 and 98–1."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘You’re fired as a service’: $17.3 billion HR company apologizes for party emoji as it rolls out layoffs as a service",
-      "url": "https://fortune.com/2026/12/17/deel-termination-service-layoffs-as-a-service-backlash-party-emoji/",
-      "published_at": "2026-12-17T20:32:36+00:00",
-      "summary": "Deel told Fortune it is not rolling back the service in which it manages “offboarding,” because “mistakes hurt people.”"
+      "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is now the richest self-made woman in the U.S.—but she plans to give 80% of it away",
+      "url": "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
+      "published_at": "2026-12-18T15:56:54+00:00",
+      "summary": "After an unconventional path from politics to AI, Daniela Amodei is now worth $33 billion—and warns that AI could deepen inequality."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "2026 was supposed to be the year of declining coal use. Instead, it hit a record 8.9 billion metric tons because of the Iran war",
-      "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
-      "published_at": "2026-12-17T21:09:38+00:00",
-      "summary": "Coal is the dirtiest fossil fuel, and the increased demand comes despite global efforts to reduce reliance on it."
+      "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "published_at": "2026-12-18T12:43:11+00:00",
+      "summary": "Analysts expect a short-term deal to avoid a return to 2025's peak tariffs."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
+      "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/",
+      "published_at": "2026-12-18T21:07:06+00:00",
+      "summary": "The CBO’s new forecast has the Fed raising rates to 4.5% by mid-2027, with unemployment kept near 4% by a slower-growing labor force."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "More people left the U.S. than moved here for the first time since 1954—and 17 states are now shrinking",
+      "url": "https://fortune.com/2026/12/18/more-people-left-the-us-than-moved-here-for-the-first-time-since-1954-trump-immigration-crackdown/",
+      "published_at": "2026-12-18T20:43:34+00:00",
+      "summary": "Economists have largely blamed Trump’s anti-immigration policies for shrinking population growth that threatens to diminish the U.S. labor force and GDP."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Companies are tokenmaxxing on AI but failing to transform how they work, IDEO’s Becca Carroll says",
+      "url": "https://fortune.com/2026/12/18/ideo-becca-carroll-ai-reinvent-work-not-efficiency/",
+      "published_at": "2026-12-18T12:11:50+00:00",
+      "summary": "The design consultancy’s CSO says firms shouldn’t chase 10% efficiency. Instead, they should use AI to make customers love them 10 times as much."
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
-      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
-      "published_at": "2026-12-18T03:50:50+00:00",
-      "summary": "<p>Enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-node GPU clusters. Today, Paris-based Mistral AI"
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "published_at": "2026-12-18T19:58:15+00:00",
+      "summary": "<p>Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious actions at 2 cents per million input tokens. A decision model returns a score for each option instead of writing text. Asked whether"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
-      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
-      "published_at": "2026-12-17T19:14:29+00:00",
-      "summary": "<p>Five AI and cloud companies provide the main security for most companies’ AI agents, but that security mainly covers agents on those providers’ products, and nearly half of the companies in our survey use nothing else, VentureBeat data and reporting show. That leaves those companies reliant on th"
+      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "published_at": "2026-12-18T19:19:44+00:00",
+      "summary": "<p>Five weeks isn't a long time span for most human endeavors — but in the AI industry, it's long enough to trade up for a newer, faster, more capable model.</p><p><a href=\"https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-"
     },
     {
       "source": "VentureBeat",
       "lang": "en",
-      "title": "Microsoft and NVIDIA are redefining where AI runs",
-      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs",
-      "published_at": "2026-12-17T16:30:00+00:00",
-      "summary": "<p>Presented by Microsoft and NVIDIA</p><p><a href=\"https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs\">Read more</a></p>"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Your GPU capacity problem may be a cache problem",
-      "url": "https://venturebeat.com/infrastructure/your-gpu-capacity-problem-may-be-a-cache-problem",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "summary": "<p>Presented by WEKA</p><p><a href=\"https://venturebeat.com/infrastructure/your-gpu-capacity-problem-may-be-a-cache-problem\">Read more</a></p>"
+      "title": "AI needs unified governance, not a unified interface",
+      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "<p>Presented by Pythian</p><p><a href=\"https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface\">Read more</a></p>"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "published_at": "2026-12-17T18:30:17+00:00",
-      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol"
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "published_at": "2026-12-18T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "published_at": "2026-12-17T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the"
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "published_at": "2026-12-18T10:00:00+00:00",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "published_at": "2026-12-17T11:00:00+00:00",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "published_at": "2026-12-17T09:40:09+00:00",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies"
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published_at": "2026-12-18T10:00:00+00:00",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,"
     }
   ]
 }

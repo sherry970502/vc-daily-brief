@@ -1,199 +1,111 @@
 {
-  "updated_at": "2026-12-19T06:02:32.034301+00:00",
+  "updated_at": "2026-12-20T06:02:21.429734+00:00",
   "period_hours": 24,
-  "article_count": 24,
+  "article_count": 13,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "published_at": "2026-12-19T02:45:00+00:00",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "published_at": "2026-12-19T21:26:42+00:00",
+      "summary": "NYC passed a separate ban on December 12."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "What Colossal didn’t say about its dire wolves",
-      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "published_at": "2026-12-19T01:10:18+00:00",
-      "summary": "The dire wolf story is coming apart."
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published_at": "2026-12-18T23:43:27+00:00",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "published_at": "2026-12-18T22:30:13+00:00",
-      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published_at": "2026-12-19T18:00:00+00:00",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published_at": "2026-12-18T19:29:10+00:00",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "published_at": "2026-12-18T17:04:15+00:00",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
-    },
-    {
-      "source": "Crunchbase News",
-      "lang": "en",
-      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
-      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-      "published_at": "2026-12-18T20:53:14+00:00",
-      "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more."
-    },
-    {
-      "source": "Crunchbase News",
-      "lang": "en",
-      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
-      "published_at": "2026-12-18T12:00:56+00:00",
-      "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring."
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "published_at": "2026-12-19T17:23:18+00:00",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China",
-      "url": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/",
-      "published_at": "2026-12-18T22:33:12+00:00",
-      "summary": "“That’s a rule we’re working on. I think you’ll see that over the next month.”"
+      "title": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
+      "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+      "published_at": "2026-12-19T22:04:59+00:00",
+      "summary": "“The reality is there are probably going to be some more incidents. There are going to be outages, and so people should make sure they’re prepared for that.”"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Top Fed official warns of an ‘inflationary mindset’ after finding out job candidates turn down offers if a rival firm promises pennies more per hour",
-      "url": "https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/",
-      "published_at": "2026-12-18T18:17:49+00:00",
-      "summary": "“It can become a self-fulfilling prophecy, making it harder for monetary policy to bring inflation back under control.”"
+      "title": "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant",
+      "url": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
+      "published_at": "2026-12-19T23:55:29+00:00",
+      "summary": "\"Moscow is conducting a deliberate and sustained campaign of aggression against Europe (and the United States) across multiple domains, designed to meet its strategic ends without inviting a counterstrike.\""
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Howard Lutnick gives Jensen Huang a $300 billion day—and Trump more headaches in Congress",
-      "url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/",
-      "published_at": "2026-12-18T16:09:08+00:00",
-      "summary": "Lutnick told senators Nvidia’s CEO shouldn’t be indicted, and the stock jumped 11.75%. The same day, Congress overrode Trump’s Epstein veto 415–5 and 98–1."
+      "title": "The new ‘trend pace’ for payrolls will be losses, despite solid GDP growth, as net migration goes into reverse and could subtract 200,000 a year",
+      "url": "https://fortune.com/2026/12/19/us-economy-jobs-trend-pace-negative-payrolls-gdp-growth-net-immigration-loss-labor-force-unemployment-rate/",
+      "published_at": "2026-12-19T19:43:14+00:00",
+      "summary": "\"The declines in the labor force underline that the economy is mired in a jobless expansion, with few jobs likely to be added on a net basis over the coming years.\""
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is now the richest self-made woman in the U.S.—but she plans to give 80% of it away",
-      "url": "https://fortune.com/2026/12/18/anthropic-cofounder-daniela-amodei-richest-self-made-woman-in-america-billionaire-career-built-on-impact/",
-      "published_at": "2026-12-18T15:56:54+00:00",
-      "summary": "After an unconventional path from politics to AI, Daniela Amodei is now worth $33 billion—and warns that AI could deepen inequality."
+      "title": "Americans soured on AI in 2026, and adults under 30 are leading the backlash, Pew finds",
+      "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
+      "published_at": "2026-12-19T18:52:57+00:00",
+      "summary": "A new Pew survey finds adults under 30 leading the shift, while Goldman Sachs expects $581 billion of this year's AI spending to land in the U.S."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
-      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
-      "published_at": "2026-12-18T12:43:11+00:00",
-      "summary": "Analysts expect a short-term deal to avoid a return to 2025's peak tariffs."
+      "title": "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
+      "url": "https://fortune.com/2026/12/19/housing-market-recession-warning-signs-economy-home-sales-construction-starts-employment/",
+      "published_at": "2026-12-19T17:25:53+00:00",
+      "summary": "\"Because housing typically leads the economy, that is a warning sign for macroeconomic conditions next year.\""
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
-      "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/",
-      "published_at": "2026-12-18T21:07:06+00:00",
-      "summary": "The CBO’s new forecast has the Fed raising rates to 4.5% by mid-2027, with unemployment kept near 4% by a slower-growing labor force."
+      "title": "An office in Berkeley incubated several AI safety groups now trying to hold labs to account. Under intense scrutiny, they are having to grow up fast",
+      "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
+      "published_at": "2026-12-19T16:37:05+00:00",
+      "summary": "Groups like METR and Redwood Research went from the fringe to the center of the AI industry's self-regulation. But their access to the labs depends on the companies they're meant to scrutinize, and the tension is starting to show."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "More people left the U.S. than moved here for the first time since 1954—and 17 states are now shrinking",
-      "url": "https://fortune.com/2026/12/18/more-people-left-the-us-than-moved-here-for-the-first-time-since-1954-trump-immigration-crackdown/",
-      "published_at": "2026-12-18T20:43:34+00:00",
-      "summary": "Economists have largely blamed Trump’s anti-immigration policies for shrinking population growth that threatens to diminish the U.S. labor force and GDP."
+      "title": "Apple cofounder Ronald Wayne—whose stake would be worth up to $500 billion had he not sold it in 1976—says that at 92, he has no regrets",
+      "url": "https://fortune.com/article/apple-third-cofounder-ronald-wayne-missed-billionaire-opportunity-no-regrets-gen-z-advice-steve-jobs-steve-wozniak/",
+      "published_at": "2026-12-19T14:32:41+00:00",
+      "summary": "Ronald Wayne helped Steve Jobs and Steve Wozniak create Apple—but sold out just 12 days in. He never became a billionaire, but tells Fortune he has no regrets."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Companies are tokenmaxxing on AI but failing to transform how they work, IDEO’s Becca Carroll says",
-      "url": "https://fortune.com/2026/12/18/ideo-becca-carroll-ai-reinvent-work-not-efficiency/",
-      "published_at": "2026-12-18T12:11:50+00:00",
-      "summary": "The design consultancy’s CSO says firms shouldn’t chase 10% efficiency. Instead, they should use AI to make customers love them 10 times as much."
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
-      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
-      "published_at": "2026-12-18T19:58:15+00:00",
-      "summary": "<p>Perplexity announced Guardian 1 Decider on Dec. 16, a decision model that screens AI agent sessions and logs for prompt injection, data exfiltration and suspicious actions at 2 cents per million input tokens. A decision model returns a score for each option instead of writing text. Asked whether"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
-      "published_at": "2026-12-18T19:19:44+00:00",
-      "summary": "<p>Five weeks isn't a long time span for most human endeavors — but in the AI industry, it's long enough to trade up for a newer, faster, more capable model.</p><p><a href=\"https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "AI needs unified governance, not a unified interface",
-      "url": "https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "summary": "<p>Presented by Pythian</p><p><a href=\"https://venturebeat.com/orchestration/ai-needs-unified-governance-not-a-unified-interface\">Read more</a></p>"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "published_at": "2026-12-18T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,"
+      "title": "Pay transparency is exposing a bigger problem: Most companies can’t explain why they pay what they pay",
+      "url": "https://fortune.com/article/pay-transparency-exposing-a-bigger-problem-most-companies-cant-explain-why-they-pay-what-they-pay/",
+      "published_at": "2026-12-19T14:29:33+00:00",
+      "summary": "Syndio’s CEO and the founder of Salary Transparent Street told Fortune workers aren't just demanding to know what their colleagues earn—they want to know why. Most employers can't tell them."
     }
   ]
 }

@@ -1,199 +1,167 @@
 {
-  "updated_at": "2026-12-22T07:28:40.520874+00:00",
+  "updated_at": "2026-12-23T07:01:54.808050+00:00",
   "period_hours": 24,
-  "article_count": 24,
+  "article_count": 20,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "published_at": "2026-12-21T21:46:02+00:00",
-      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "published_at": "2026-12-21T21:41:00+00:00",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "published_at": "2026-12-22T20:30:12+00:00",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "published_at": "2026-12-21T21:35:40+00:00",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "published_at": "2026-12-22T17:21:13+00:00",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "published_at": "2026-12-21T21:31:09+00:00",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "published_at": "2026-12-21T20:14:47+00:00",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "published_at": "2026-12-22T16:36:21+00:00",
+      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "published_at": "2026-12-21T19:30:00+00:00",
-      "summary": "Pricing will remain the same for both models."
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "published_at": "2026-12-21T18:13:37+00:00",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
-      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
-      "published_at": "2026-12-21T12:00:37+00:00",
-      "summary": "Startup buyers seem to be increasingly willing to write big checks for sought-after companies."
+      "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+      "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+      "published_at": "2026-12-22T12:00:40+00:00",
+      "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past month."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Tesla’s Cybertruck is getting a second life as a potential collector’s item, with used prices soaring 18% since Elon Musk killed the model",
-      "url": "https://fortune.com/2026/12/21/tesla-cybertruck-used-car-collectible-prices-up-18-percent-elon-musk-electric-vehicles/",
-      "published_at": "2026-12-21T23:25:40+00:00",
-      "summary": "As a used vehicle, both the 2024 and 2025 versions of the Cybertruck are now fetching an average asking price of around $97,000."
+      "title": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth",
+      "url": "https://fortune.com/2026/12/22/robinhood-ceo-vlad-tenev-trump-accounts-new-american-dream/",
+      "published_at": "2026-12-22T14:00:32+00:00",
+      "summary": "Vlad Tenev says Trump Accounts make ownership a “birthright.” In October, he told investors a large portion of those kids should become customers."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "A cancer patient got a $3,995 bill after hitting her out-of-pocket max. Then Mark Cuban weighed in",
-      "url": "https://fortune.com/2026/12/21/mark-cuban-ssm-health-cancer-patient-medical-bill/",
-      "published_at": "2026-12-21T20:50:13+00:00",
-      "summary": "Lindsay Fischer says SSM Health agreed to cancel the charge. Fewer than half of patients who spot a billing error ever challenge it."
+      "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+      "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
+      "published_at": "2026-12-22T21:45:01+00:00",
+      "summary": "Nvidia is riding a Lutnick-Congress rollercoaster."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a ‘permanent tax on the world’ as defense costs mount",
-      "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
-      "published_at": "2026-12-21T22:39:49+00:00",
-      "summary": "Nadella said AI companies should give cybersecurity experts first access to their most advanced models."
+      "title": "The CMO of a $72B insurance brokerage says marketing must become a profit center as AI raises the stakes",
+      "url": "https://fortune.com/article/gallagher-cmo-72b-insurance-brokerage-marketing-profit-center-ai-stakes/",
+      "published_at": "2026-12-22T11:30:00+00:00",
+      "summary": "Behr is playing the long game with a generation priced out of homeownership."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
-      "url": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
-      "published_at": "2026-12-21T20:50:57+00:00",
-      "summary": "The e-commerce giant shows it is willing to work with outside agents, but on its terms."
+      "title": "Brace yourself—2027 is likely to be weird",
+      "url": "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/",
+      "published_at": "2026-12-22T19:58:42+00:00",
+      "summary": "AI-powered cyberattacks will continue, AI will accelerate biology, federal AI regulation is coming, and things could get very strange."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The macro AI jobs debate is useless to CEOs. These are the internal mismatches that actually matter",
-      "url": "https://fortune.com/2026/12/21/ai-jobs-debate-internal-talent-mismatches-bcg/",
-      "published_at": "2026-12-21T22:00:00+00:00",
-      "summary": "From Japan’s retiring experts to India’s junior devs, BCG’s Asia chair explains why misaligned talent “clocks” are the real leadership crisis."
+      "title": "A fast-rising OpenAI executive is under fire for her handling of Hugging Face incident and allegedly deprioritizing safety",
+      "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/",
+      "published_at": "2026-12-22T11:31:04+00:00",
+      "summary": "Research vice president Mia Glaese is no longer overseeing OpenAI's safety team after filings in a lawsuit raised questions about her conduct and commitment to safety"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "A 35-year-old Oklahoma cattle rancher built a community-oriented business model. Now the state is investigating potential securities law violations",
-      "url": "https://fortune.com/2026/12/21/oklahoma-cattle-rancher-securities-investigation-herd-share-business-model/",
-      "published_at": "2026-12-21T21:41:24+00:00",
-      "summary": "Joel Hollingsworth has a herd share program with 500 cattle outside of Tulsa that has become endangered by an ongoing regulatory battle."
+      "title": "Venture’s $1 trillion liquidity problem is here to stay",
+      "url": "https://fortune.com/2026/12/22/venture-capital-1-trillion-liquidity-problem-secondaries-pinegrove/",
+      "published_at": "2026-12-22T13:30:00+00:00",
+      "summary": "Investors will need to get creative to unlock value."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Rich parents or a high SAT score might give future entrepreneurs a head start—but their first job may matter even more, new research finds",
-      "url": "https://fortune.com/2026/12/21/rich-parents-high-sat-score-give-future-entrepreneurs-head-start-first-jobs-may-matter-more/",
-      "published_at": "2026-12-21T16:45:58+00:00",
-      "summary": "Working at a local auto repair shop or legal office gives young workers a better chance of becoming founders and creating new opportunities for others."
+      "title": "Realtor.com scored 43 luxury housing markets. Naples won, Boise was No. 2, and Miami came in fifth",
+      "url": "https://fortune.com/2026/12/22/what-are-the-top-luxury-housing-markets-boise-miami-minneapolis-los-angeles-realtor-com-report-2026/",
+      "published_at": "2026-12-22T18:41:53+00:00",
+      "summary": "Realtor.com's year-end ranking rewards space, stability, and value, not just sky-high prices."
     },
     {
-      "source": "VentureBeat",
+      "source": "Fortune",
       "lang": "en",
-      "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
-      "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
-      "published_at": "2026-12-21T20:40:04+00:00",
-      "summary": "<p>Reflection AI, the New York City-headquartered startup that's so-far made a name for itself training and releasing open source AI language models optimized for token efficiency (reduced verbosity, and therefore, reduced cost to complete tasks), today is back with a new release designed for enterp"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
-      "published_at": "2026-12-21T19:55:50+00:00",
-      "summary": "<p>Anthropic just launched updated versions of its flagship AI language model and mid-tier counterpart: Claude Opus 5.6 and Claude Sonnet 5.6.</p><p><a href=\"https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-      "published_at": "2026-12-21T18:43:46+00:00",
-      "summary": "<p>OpenAI today unveiled GPT-Ada, a reinforcement-learning reasoning model capable of designing Linux-booting CPUs from scratch, slashing AI inference hardware bills by up to 72%, and proving more than a third of a curated benchmark of open Paul Erdős math problems.</p><p><a href=\"https://venturebea"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Agentic AI is rewriting the economics of AI infrastructure",
-      "url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "summary": "<p>Presented by Nutanix</p><p><a href=\"https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure\">Read more</a></p>"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "The economics of enterprise security are slowing the response to AI-driven attacks",
-      "url": "https://venturebeat.com/security/the-economics-of-enterprise-security-are-slowing-the-response-to-ai-driven-attacks",
-      "published_at": "2026-12-21T14:30:00+00:00",
-      "summary": "<p>Presented by Elastic</p><p><a href=\"https://venturebeat.com/security/the-economics-of-enterprise-security-are-slowing-the-response-to-ai-driven-attacks\">Read more</a></p>"
+      "title": "Kevin Durant blasts ‘heartbreaking’ loss of Nike contract as shoe giant confirms ‘terminated’ deal — its stock is down nearly 50% on the year",
+      "url": "https://fortune.com/2026/12/22/kevin-durant-loss-lifetime-nike-contract-turnaround-stock-down/",
+      "published_at": "2026-12-22T18:17:52+00:00",
+      "summary": "Nike’s turnaround plan had the NBA at its core. Durant’s lawyer warn the cancelled contract bodes poorly for the retailer."
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "published_at": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate"
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "published_at": "2026-12-22T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160;"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "published_at": "2026-12-21T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type"
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The six worst technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "published_at": "2026-12-21T10:00:00+00:00",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolog"
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and h"
     }
   ]
 }

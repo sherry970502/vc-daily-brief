@@ -1,246 +1,190 @@
 {
-  "updated_at": "2026-12-24T07:16:01.114354+00:00",
+  "updated_at": "2026-12-25T07:34:27.617515+00:00",
   "period_hours": 24,
-  "article_count": 30,
+  "article_count": 23,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "published_at": "2026-12-23T19:27:01+00:00",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards."
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published_at": "2026-12-24T16:38:02+00:00",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published_at": "2026-12-23T18:51:10+00:00",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published_at": "2026-12-23T18:12:10+00:00",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published_at": "2026-12-24T15:40:17+00:00",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published_at": "2026-12-23T16:43:29+00:00",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "published_at": "2026-12-23T14:24:32+00:00",
-      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro."
-    },
-    {
-      "source": "Crunchbase News",
-      "lang": "en",
-      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-      "published_at": "2026-12-23T12:00:37+00:00",
-      "summary": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t."
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "published_at": "2026-12-24T13:45:26+00:00",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "OpenAI is planning special retail spaces to demo and sell its mystery Jony Ive-designed hardware device",
-      "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/",
-      "published_at": "2026-12-24T01:43:27+00:00",
-      "summary": "Job listings outline \"OpenAI-owned experiences\" designed to win over shoppers ahead of the gadget’s expected 2027 debut."
+      "title": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
+      "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
+      "published_at": "2026-12-24T17:30:00+00:00",
+      "summary": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Rent forever, dude’: Mega-investor Grant Cardone would tell his own kids to be tenants for life",
-      "url": "https://fortune.com/2026/12/23/grant-cardone-rent-forever-own-kids-gen-z-landlord-apartments-homeownership/",
-      "published_at": "2026-12-23T15:35:30+00:00",
-      "summary": "In the 2026 economy, does it make more sense to buy or rent?"
+      "title": "Mercor’s CEO, one of the world’s youngest self-made billionaires, says he’s ending China sales",
+      "url": "https://fortune.com/2026/12/24/mercor-china-ai-training-data-sales-brendan-foody/",
+      "published_at": "2026-12-24T08:03:00+00:00",
+      "summary": "CEO Brendan Foody says China is less than 1% of revenue. House lawmakers want three years of figures, and the defense bill's AI provision skips data sales."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "A Trump Account could make a kid a millionaire by 45 with Elon Musk and Michael Dell chipping in—but the math comes with a catch",
-      "url": "https://fortune.com/article/trump-accounts-elon-musk-michael-dell-how-much-kids-make-millionaire/",
-      "published_at": "2026-12-23T15:43:40+00:00",
-      "summary": "Four financial planners break down how much your kid could really make, where it fits with your 401(k), and the catch parents keep missing."
+      "title": "Trump shocked by the size of his own $1.4 trillion farm bill: ‘If I heard that, I probably wouldn’t have approved it’",
+      "url": "https://fortune.com/2026/12/24/trump-farm-bill-grocery-prices-usda-forecast-farmers-corn-costs/",
+      "published_at": "2026-12-24T16:33:36+00:00",
+      "summary": "Trump said the law \"reduces food and grocery prices,\" but farmers are still losing money on corn, and the next check is due in February."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘I don’t know that we’re going to be able to do it’: Trump wavers on $25 million Red Cross HQ deal a top Democrat called ‘basically stealing’",
-      "url": "https://fortune.com/2026/12/23/trump-wavers-25-million-dollar-red-cross-building-sale-democratic-scrutiny-basically-stealing/",
-      "published_at": "2026-12-23T20:44:27+00:00",
-      "summary": "The Trump administration announced on Tuesday a deal to sell the Red Cross headquarters to the president’s library foundation led by his son Eric Trump."
+      "title": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
+      "url": "https://fortune.com/2026/12/24/trump-bump-10-years-later-republicans-follow-news-pew-research/",
+      "published_at": "2026-12-24T16:23:30+00:00",
+      "summary": "In 2016, the head of CBS called Trump’s run “damn good” for business. A decade later, just 31% of Americans closely follow the news."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Clint Eastwood, the libertarian cowboy who turned a $15,000 spaghetti western into a $4 billion box-office empire, dies at 96",
-      "url": "https://fortune.com/2026/12/23/clint-eastwood-dies-96-malpaso-business-career/",
-      "published_at": "2026-12-23T16:10:08+00:00",
-      "summary": "The actor and director used his spaghetti western money to start Malpaso in 1967, then spent decades delivering films early and under budget."
+      "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
+      "published_at": "2026-12-24T16:20:00+00:00",
+      "summary": "S&#038;P faulted Nvidia’s management and said credit support for partners or customers could help bring on another downgrade."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Superheroes are a catastrophe’: What Frank Herbert’s ‘Dune’ warns about AI’s founder-kings",
-      "url": "https://fortune.com/2026/12/23/dune-part-three-ai-founder-control-anthropic-musk-huang/",
-      "published_at": "2026-12-23T16:52:07+00:00",
-      "summary": "From Anthropic's 50.1% founder vote to state bans on AI personhood, the industry is writing rules with no expiration date. Frank Herbert saw the danger."
+      "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
+      "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/",
+      "published_at": "2026-12-24T15:15:04+00:00",
+      "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Anthropic’s internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
-      "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
-      "published_at": "2026-12-23T13:55:53+00:00",
-      "summary": "METR studies found Anthropic already deploys AI agent 'ensembles' so vast no human can effectively monitor what they are doing."
+      "title": "MLB says it lost money for 7 years running. The union wants more for players—and a lockout puts 2027 at risk",
+      "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/",
+      "published_at": "2026-12-24T15:09:20+00:00",
+      "summary": "Commissioner Rob Manfred told Congress the league is in the red but not by how much. The union says a salary cap would shrink players’ share of revenue."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "New-home sales just fell to their lowest level since 2022—and a new house’s $25,000 price edge over a used one is all but gone",
-      "url": "https://fortune.com/2026/12/23/new-home-sales-november-lowest-since-2022-price-gap-existing-homes/",
-      "published_at": "2026-12-23T17:08:43+00:00",
-      "summary": "The median new house sold for $411,800 in November, $2,400 more than an existing home. In October, it was $25,000 cheaper."
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
-      "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
-      "published_at": "2026-12-23T17:13:29+00:00",
-      "summary": "<p>An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.</p><p><a href=\"https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-m"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Business-ready data is the missing link between AI investment and ROI",
-      "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
-      "published_at": "2026-12-23T11:26:53+00:00",
-      "summary": "<p>Presented by Capgemini</p><p><a href=\"https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi\">Read more</a></p>"
+      "title": "Trump signs farm bill, along with order weakening food assistance provision",
+      "url": "https://fortune.com/2026/12/24/trump-farm-bill-snap-executive-order-states-payment-errors/",
+      "published_at": "2026-12-24T14:47:06+00:00",
+      "summary": "Under the order, the federal government would collect from states the value of SNAP payments made in error."
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "published_at": "2026-12-23T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr"
-    },
-    {
-      "source": "MIT Tech Review",
-      "lang": "en",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "published_at": "2026-12-23T10:00:00+00:00",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a po"
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers"
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "“三驾马车”解体后，民生银行走稳了吗",
-      "url": "https://www.huxiu.com/article/4916572.html?f=rss",
-      "published_at": "2026-12-24T15:07:19+08:00",
+      "title": "猪价创十年新低，2027年能等来反转吗",
+      "url": "https://www.huxiu.com/article/4916940.html?f=rss",
+      "published_at": "2026-12-25T15:24:20+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "患难真情：马斯克真金白银支持老黄，2500亿美元锁定英伟达1/3营收",
-      "url": "https://www.huxiu.com/article/4916570.html?f=rss",
-      "published_at": "2026-12-24T15:03:09+08:00",
+      "title": "俄罗斯学者：苏联真正的解体，直到今天还在发生",
+      "url": "https://www.huxiu.com/article/4916938.html?f=rss",
+      "published_at": "2026-12-25T15:17:46+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "超越硅基技术，美国如何争夺下一代AI基础设施优势？",
-      "url": "https://www.huxiu.com/article/4916568.html?f=rss",
-      "published_at": "2026-12-24T15:00:19+08:00",
+      "title": "沈逸：中国开出5亿罚单，日本看懂了吗？",
+      "url": "https://www.huxiu.com/article/4916937.html?f=rss",
+      "published_at": "2026-12-25T15:16:56+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "AI平权时代结束了",
-      "url": "https://www.huxiu.com/article/4916547.html?f=rss",
-      "published_at": "2026-12-24T14:59:23+08:00",
+      "title": "具身智能幻觉破灭",
+      "url": "https://www.huxiu.com/article/4916936.html?f=rss",
+      "published_at": "2026-12-25T15:13:19+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "怎样改掉懒得洗内裤的习惯？",
-      "url": "https://www.huxiu.com/article/4916563.html?f=rss",
-      "published_at": "2026-12-24T14:53:16+08:00",
+      "title": "年轻人热捧的北欧干巴饭，是平替版司美格鲁肽？",
+      "url": "https://www.huxiu.com/article/4916935.html?f=rss",
+      "published_at": "2026-12-25T15:11:44+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "首尔之冬：变了的总统，变不了的政治？",
-      "url": "https://www.huxiu.com/article/4916562.html?f=rss",
-      "published_at": "2026-12-24T14:50:38+08:00",
+      "title": "被韩国人疯抢的中国“邪恶主食”，身价已经超过车厘子了",
+      "url": "https://www.huxiu.com/article/4916931.html?f=rss",
+      "published_at": "2026-12-25T15:09:35+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "花300在县城住上希尔顿，没想到酒店比我还抠",
-      "url": "https://www.huxiu.com/article/4916560.html?f=rss",
-      "published_at": "2026-12-24T14:47:55+08:00",
-      "summary": ""
+      "title": "毫无保留公开一下：我是如何定向获取一手AI热点的",
+      "url": "https://www.huxiu.com/article/4916924.html?f=rss",
+      "published_at": "2026-12-25T14:58:07+08:00",
+      "summary": "世界的事，交给Agent盯着"
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "机器人不必长得像人，优艾智合要去香港IPO",
-      "url": "https://www.huxiu.com/article/4916553.html?f=rss",
-      "published_at": "2026-12-24T14:39:40+08:00",
+      "title": "AI杀不死美妆视觉策划，它杀死了“美妆视觉没人能验收”的视觉供给",
+      "url": "https://www.huxiu.com/article/4916915.html?f=rss",
+      "published_at": "2026-12-25T14:30:38+08:00",
       "summary": ""
     }
   ]

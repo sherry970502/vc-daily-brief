@@ -1,191 +1,95 @@
 {
-  "updated_at": "2026-12-25T07:34:27.617515+00:00",
+  "updated_at": "2026-12-26T07:07:45.526249+00:00",
   "period_hours": 24,
-  "article_count": 23,
+  "article_count": 11,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published_at": "2026-12-24T22:32:42+00:00",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "published_at": "2026-12-25T23:45:00+00:00",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "published_at": "2026-12-24T16:38:02+00:00",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published_at": "2026-12-24T16:01:28+00:00",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "published_at": "2026-12-24T15:40:17+00:00",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "published_at": "2026-12-24T13:45:26+00:00",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
-      "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
-      "published_at": "2026-12-24T17:30:00+00:00",
-      "summary": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs."
+      "title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
+      "url": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
+      "published_at": "2026-12-25T18:18:53+00:00",
+      "summary": "Technology could do ‘great harm,’ the king said, but what makes us human ‘cannot be written in computer code.’"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Mercor’s CEO, one of the world’s youngest self-made billionaires, says he’s ending China sales",
-      "url": "https://fortune.com/2026/12/24/mercor-china-ai-training-data-sales-brendan-foody/",
-      "published_at": "2026-12-24T08:03:00+00:00",
-      "summary": "CEO Brendan Foody says China is less than 1% of revenue. House lawmakers want three years of figures, and the defense bill's AI provision skips data sales."
+      "title": "Millennials are leapfrogging Gen X in the housing market—the score is 921,666 to 214,458",
+      "url": "https://fortune.com/2026/12/25/millennials-gen-x-homeownership-leapfrog-first-american-census/",
+      "published_at": "2026-12-25T15:16:00+00:00",
+      "summary": "Gen X still leads, 25.4 million homeowner households to 21.3 million, but a First American analysis of Census data shows where the momentum is."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Trump shocked by the size of his own $1.4 trillion farm bill: ‘If I heard that, I probably wouldn’t have approved it’",
-      "url": "https://fortune.com/2026/12/24/trump-farm-bill-grocery-prices-usda-forecast-farmers-corn-costs/",
-      "published_at": "2026-12-24T16:33:36+00:00",
-      "summary": "Trump said the law \"reduces food and grocery prices,\" but farmers are still losing money on corn, and the next check is due in February."
+      "title": "In Chris Farley’s memory, his cousin, the CEO of $50 billion Ford, spends the Christmas season visiting a Detroit homeless center with a classroom named for the SNL star",
+      "url": "https://fortune.com/2026/12/25/ford-ceo-jim-farley-chris-farley-snl-christmas-homeless-center-detroit/",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "summary": "Jim Farley visits Detroit’s Pope Francis Center at Christmastime. A recovery classroom there carries his cousin’s name."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
-      "url": "https://fortune.com/2026/12/24/trump-bump-10-years-later-republicans-follow-news-pew-research/",
-      "published_at": "2026-12-24T16:23:30+00:00",
-      "summary": "In 2016, the head of CBS called Trump’s run “damn good” for business. A decade later, just 31% of Americans closely follow the news."
+      "title": "‘We’d spend it, whoo!’: Why Warren Buffett swapped his family’s $10,000 Christmas cash for stock",
+      "url": "https://fortune.com/2026/12/25/how-ultrawealthy-give-holiday-gifts-warren-buffett-lucy-guo/",
+      "published_at": "2026-12-25T14:25:00+00:00",
+      "summary": "Mary Buffett says her father-in-law changed his Christmas gift from cash to stock. Scale AI cofounder Lucy Guo is covering strangers' groceries and gas."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
-      "published_at": "2026-12-24T16:20:00+00:00",
-      "summary": "S&#038;P faulted Nvidia’s management and said credit support for partners or customers could help bring on another downgrade."
+      "title": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
+      "url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
+      "published_at": "2026-12-25T12:28:00+00:00",
+      "summary": "Dealers set the prices and close the sales. Amazon, which has expanded from 48 cities to more than 150, says it makes its money on advertising."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage",
-      "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/",
-      "published_at": "2026-12-24T15:15:04+00:00",
-      "summary": "The six-month pause preserves a fragile détente, keeping U.S.-China trade from spiraling back into triple-digit tariffs and export controls."
+      "title": "This millennial home designer spent 9 months building a replica of ‘The Holiday’ cottage—its booked for the holidays and renting out fast",
+      "url": "https://fortune.com/article/millennial-home-designer-spent-9-months-building-replica-of-the-holiday-cottage-booked-for-the-holidays-renting-out-fast/",
+      "published_at": "2026-12-25T11:37:12+00:00",
+      "summary": "Lucy Small, a Georgia-based home designer, had 4,000 fans lined up to rent her festive cottage years before it hit the market. She says the home is so special that its success can’t “be replicated.”"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "MLB says it lost money for 7 years running. The union wants more for players—and a lockout puts 2027 at risk",
-      "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/",
-      "published_at": "2026-12-24T15:09:20+00:00",
-      "summary": "Commissioner Rob Manfred told Congress the league is in the red but not by how much. The union says a salary cap would shrink players’ share of revenue."
+      "title": "Despite making over $200,000 a year, many NFL referees still hold full-time jobs as attorneys, aerospace engineers, and college professors",
+      "url": "https://fortune.com/article/nfl-referees-six-figure-salaries-side-gig-but-work-full-time-jobs-as-lawyer-engineer-professor/",
+      "published_at": "2026-12-25T11:32:20+00:00",
+      "summary": "Gen Z may be juggling multiple jobs out of financial necessity, but they’re not alone. Many of the NFL’s 121 referees hold second jobs—just for fun."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Trump signs farm bill, along with order weakening food assistance provision",
-      "url": "https://fortune.com/2026/12/24/trump-farm-bill-snap-executive-order-states-payment-errors/",
-      "published_at": "2026-12-24T14:47:06+00:00",
-      "summary": "Under the order, the federal government would collect from states the value of SNAP payments made in error."
+      "title": "Less than 10 billionaires have kept their promise to give away their fortune—and a philanthropy CEO says Elon Musk is right about why: ‘It’s hard’",
+      "url": "https://fortune.com/article/less-than-10-billionaires-have-given-away-fortune-philanthropy-ceo-says-elon-musk-is-right-about-why/",
+      "published_at": "2026-12-25T11:28:41+00:00",
+      "summary": "Exclusive: The CEO who gives away billions for a living says Elon Musk is right: Philanthropy is very hard—but stop waiting on billionaires to do it."
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers"
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "猪价创十年新低，2027年能等来反转吗",
-      "url": "https://www.huxiu.com/article/4916940.html?f=rss",
-      "published_at": "2026-12-25T15:24:20+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "俄罗斯学者：苏联真正的解体，直到今天还在发生",
-      "url": "https://www.huxiu.com/article/4916938.html?f=rss",
-      "published_at": "2026-12-25T15:17:46+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "沈逸：中国开出5亿罚单，日本看懂了吗？",
-      "url": "https://www.huxiu.com/article/4916937.html?f=rss",
-      "published_at": "2026-12-25T15:16:56+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "具身智能幻觉破灭",
-      "url": "https://www.huxiu.com/article/4916936.html?f=rss",
-      "published_at": "2026-12-25T15:13:19+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "年轻人热捧的北欧干巴饭，是平替版司美格鲁肽？",
-      "url": "https://www.huxiu.com/article/4916935.html?f=rss",
-      "published_at": "2026-12-25T15:11:44+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "被韩国人疯抢的中国“邪恶主食”，身价已经超过车厘子了",
-      "url": "https://www.huxiu.com/article/4916931.html?f=rss",
-      "published_at": "2026-12-25T15:09:35+08:00",
-      "summary": ""
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "毫无保留公开一下：我是如何定向获取一手AI热点的",
-      "url": "https://www.huxiu.com/article/4916924.html?f=rss",
-      "published_at": "2026-12-25T14:58:07+08:00",
-      "summary": "世界的事，交给Agent盯着"
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "AI杀不死美妆视觉策划，它杀死了“美妆视觉没人能验收”的视觉供给",
-      "url": "https://www.huxiu.com/article/4916915.html?f=rss",
-      "published_at": "2026-12-25T14:30:38+08:00",
-      "summary": ""
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching"
     }
   ]
 }

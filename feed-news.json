@@ -1,182 +1,222 @@
 {
-  "updated_at": "2026-12-28T07:56:30.549773+00:00",
+  "updated_at": "2026-12-29T08:02:23.964904+00:00",
   "period_hours": 24,
-  "article_count": 22,
+  "article_count": 27,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "published_at": "2026-12-27T22:15:00+00:00",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "published_at": "2026-12-27T22:00:00+00:00",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive."
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Elizabeth Holmes has a new legal team",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "published_at": "2026-12-27T20:46:37+00:00",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "published_at": "2026-12-28T21:24:37+00:00",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "published_at": "2026-12-27T19:32:22+00:00",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "published_at": "2026-12-27T17:18:49+00:00",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "published_at": "2026-12-28T19:41:10+00:00",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "published_at": "2026-12-27T17:00:00+00:00",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "published_at": "2026-12-28T19:08:14+00:00",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "published_at": "2026-12-27T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special."
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special."
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+      "source": "Crunchbase News",
+      "lang": "en",
+      "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+      "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+      "published_at": "2026-12-28T12:00:34+00:00",
+      "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "A caregiving deficit will add to Social Security’s funding crunch, as depopulation leaves millions without family who could come to the rescue",
-      "url": "https://fortune.com/2026/12/27/caregiving-deficit-social-securitys-funding-crunch-depopulation-immigration-crackdown/",
-      "published_at": "2026-12-27T23:45:06+00:00",
-      "summary": "More than 6 million Americans over 50 will have no living partner, child, sibling or parent by 2060, tripling from nearly 2 million in 2015."
+      "title": "20 forecasters on 2027: No recession, more AI layoffs, the ‘death’ of PR, and other surprising predictions for the year ahead",
+      "url": "https://fortune.com/2026/12/28/2027-predictions-ceos-inner-trump-ai-spending-boom-jensen-huang-recession/",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "summary": "Nobody sees a recession coming."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Everywhere we look, the Creator Economy is winning.’ Platforms that embrace user-generated content are beating ‘closed’ rivals, analyst says",
-      "url": "https://fortune.com/2026/12/27/creator-economy-user-generated-content-platforms-social-media-influencers/",
-      "published_at": "2026-12-27T22:04:01+00:00",
-      "summary": "‘Open’ platforms that embrace UGC are beating ‘closed’ platforms as AI enables better content discovery and faster content creation.\""
+      "title": "Microsoft’s Satya Nadella warns AI era could mirror the Renaissance: Genius amid plagues and bloody wars",
+      "url": "https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/",
+      "published_at": "2026-12-28T16:11:08+00:00",
+      "summary": "Microsoft’s CEO is unsure whether AI’s rapid rise will benefit everyone—or mirror when Michelangelo and Leonardo da Vinci thrived amid suffering."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Godfather of AI’ says he would do the same thing he did in the 1980s when he pioneered artificial neural networks—but shares his only regret",
-      "url": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/",
-      "published_at": "2026-12-27T19:41:21+00:00",
-      "summary": "\"We thought it would be a long, long time before it was comparable with people, and we thought there'd be plenty of time to worry about the risks.\""
+      "title": "The indispensable truth about the replaceable Huang and Nvidia",
+      "url": "https://fortune.com/2026/12/28/jensen-huang-nvidia-babe-ruth-replaceable-sonnenfeld/",
+      "published_at": "2026-12-28T22:30:00+00:00",
+      "summary": "The Yankees won 23 titles after Babe Ruth"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Meet GAESA, the Cuban military’s secretive business empire that controls as much as 70% of the communist regime’s economy",
-      "url": "https://fortune.com/2026/12/27/what-is-gaesa-cuban-military-secret-business-empire-communist-economy-us-intervention/",
-      "published_at": "2026-12-27T17:29:50+00:00",
-      "summary": "GAESA began in the 1990s, when the Soviet Union collapsed and Cuba lost its top financial backer."
+      "title": "Bernie Sanders calls out billionaires ‘preparing for doomsday’: ‘What do they know that we don’t know?’",
+      "url": "https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/",
+      "published_at": "2026-12-28T16:04:04+00:00",
+      "summary": "The Vermont senator pointed to Sam Altman’s guns, gold, and gas masks. OpenAI says tying the CEO’s ranch upgrades to an AI apocalypse is speculation."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Costco’s 2-week apocalypse: Cyber’s ‘Black October’ sparked a rice, generator and canned food boom, but the real money was in gun sales",
-      "url": "https://fortune.com/2026/12/27/costco-panic-buying-gun-sales-background-checks-midterms-smith-wesson/",
-      "published_at": "2026-12-27T16:31:55+00:00",
-      "summary": "Costco’s CFO says emergency buying lasted “a couple of weeks.” Background checks tied to gun sales jumped 29% in November."
+      "title": "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back, according to researchers",
+      "url": "https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/",
+      "published_at": "2026-12-28T21:59:51+00:00",
+      "summary": "“Unlike a web search, a chatbot can be argued with. The more a patient pushed, the more the model gave way,” the researchers wrote."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16%",
-      "url": "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/",
-      "published_at": "2026-12-27T16:08:26+00:00",
-      "summary": "The average company put about three-quarters of its refund into cash and debt, while CFOs expect to raise prices 4.4% on average in 2027."
+      "title": "Gold’s Volatile Year Is Coming to a Close. 5 Things to Know Before Rolling Over a 401(k) Into a Gold IRA",
+      "url": "https://fortune.com/article/volatile-gold-prices-401k-gold-ira-what-to-know/",
+      "published_at": "2026-12-28T20:05:06+00:00",
+      "summary": "We’ll walk you through direct vs. indirect rollovers, traditional vs. Roth IRAs, and more if you’re considering a rollover to add gold to your retirement plan."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "First the Strait of Hormuz, now the Straits of Florida: Trump’s Cuba strike highlights another energy chokepoint for global markets",
+      "url": "https://fortune.com/2026/12/28/us-airstrike-cuba-straits-of-florida-yucatan-channel-shipping-routes-oil-lng-energy-exports/",
+      "published_at": "2026-12-28T20:01:30+00:00",
+      "summary": "\"That's an absolute powerful shipping lane, goes right by Cuba.\""
+    },
+    {
+      "source": "VentureBeat",
+      "lang": "en",
+      "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "published_at": "2026-12-28T23:58:13+00:00",
+      "summary": "<p>AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority t"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s"
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "实地探访美国数据中心：抗议者到底在反对什么？",
-      "url": "https://www.huxiu.com/article/4916981.html?f=rss",
-      "published_at": "2026-12-28T15:50:33+08:00",
-      "summary": "深聊数据中心之争"
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "2026年，105家加密财库大溃败",
-      "url": "https://www.huxiu.com/article/4917648.html?f=rss",
-      "published_at": "2026-12-28T15:48:50+08:00",
+      "title": "接稳恒大系并首次换帅，海港人寿能活得好吗？",
+      "url": "https://www.huxiu.com/article/4918051.html?f=rss",
+      "published_at": "2026-12-29T15:59:27+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "中国博士生给AI开发“减肥药”，能帮DeepSeek省出10万块1TB硬盘",
-      "url": "https://www.huxiu.com/article/4917639.html?f=rss",
-      "published_at": "2026-12-28T15:30:52+08:00",
+      "title": "M Stand卖了，咖啡有点苦",
+      "url": "https://www.huxiu.com/article/4918046.html?f=rss",
+      "published_at": "2026-12-29T15:52:38+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "海底捞的公关，只会道歉？",
-      "url": "https://www.huxiu.com/article/4917638.html?f=rss",
-      "published_at": "2026-12-28T15:25:46+08:00",
+      "title": "五大白衣骑士排名，京东救追觅之前，有人70亿封神，有人150亿血亏",
+      "url": "https://www.huxiu.com/article/4916303.html?f=rss",
+      "published_at": "2026-12-29T15:42:21+08:00",
+      "summary": "盘点中国商业史上最经典的五次救援"
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "杜世超：从《后会友期》到“大肥鱼”，年轻人在哪寻找亲密关系？",
+      "url": "https://www.huxiu.com/article/4918040.html?f=rss",
+      "published_at": "2026-12-29T15:38:57+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "今年“最大”破产案诞生了",
-      "url": "https://www.huxiu.com/article/4917635.html?f=rss",
-      "published_at": "2026-12-28T15:16:59+08:00",
-      "summary": "市值跌超96%，股价不足1美元"
-    },
-    {
-      "source": "虎嗅",
-      "lang": "zh",
-      "title": "基金公司史上最大亏损",
-      "url": "https://www.huxiu.com/article/4917633.html?f=rss",
-      "published_at": "2026-12-28T15:11:52+08:00",
+      "title": "独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy",
+      "url": "https://www.huxiu.com/article/4918039.html?f=rss",
+      "published_at": "2026-12-29T15:38:50+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "可扩展的心智、记忆与人的一生：心智的边界",
-      "url": "https://www.huxiu.com/article/4917604.html?f=rss",
-      "published_at": "2026-12-28T15:01:18+08:00",
-      "summary": "人的一生，最重要的是记忆"
+      "title": "51 万粉丝的账号，法院为什么判给了公司",
+      "url": "https://www.huxiu.com/article/4918035.html?f=rss",
+      "published_at": "2026-12-29T15:25:37+08:00",
+      "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "大模型进入执行阶段：企业真正缺的不是更多智能体",
-      "url": "https://www.huxiu.com/article/4917610.html?f=rss",
-      "published_at": "2026-12-28T15:00:38+08:00",
+      "title": "机器人出海的新关口：从装柜发船，到参数表和代码仓",
+      "url": "https://www.huxiu.com/article/4918032.html?f=rss",
+      "published_at": "2026-12-29T15:22:24+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "智谱与MiniMax，谁先走出增收不赚钱？",
+      "url": "https://www.huxiu.com/article/4918030.html?f=rss",
+      "published_at": "2026-12-29T15:18:01+08:00",
       "summary": ""
     }
   ]

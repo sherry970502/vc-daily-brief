@@ -1,246 +1,190 @@
 {
-  "updated_at": "2026-12-30T07:48:02.209708+00:00",
+  "updated_at": "2026-12-31T07:51:09.007344+00:00",
   "period_hours": 24,
-  "article_count": 30,
+  "article_count": 23,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published_at": "2026-12-30T00:02:26+00:00",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "published_at": "2026-12-30T18:49:46+00:00",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "published_at": "2026-12-29T23:23:56+00:00",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "published_at": "2026-12-30T17:05:00+00:00",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "published_at": "2026-12-29T20:15:00+00:00",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "published_at": "2026-12-30T16:45:00+00:00",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "published_at": "2026-12-29T19:44:30+00:00",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "published_at": "2026-12-30T15:43:18+00:00",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "published_at": "2026-12-29T16:17:00+00:00",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants."
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published_at": "2026-12-29T16:05:00+00:00",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "published_at": "2026-12-29T15:45:00+00:00",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
     },
     {
       "source": "Crunchbase News",
       "lang": "en",
-      "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
-      "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
-      "published_at": "2026-12-29T12:00:23+00:00",
-      "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share."
+      "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "published_at": "2026-12-30T12:00:35+00:00",
+      "summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it",
-      "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/",
-      "published_at": "2026-12-30T01:00:00+00:00",
-      "summary": "China’s broken promises make the case for chip controls"
+      "title": "The S&P 500 just flashed a ‘death cross’ for the first time since Trump’s tariff Liberation Day",
+      "url": "https://fortune.com/article/sp-500-death-cross-liberation-day-buying-opportunity-lpl/",
+      "published_at": "2026-12-30T20:39:20+00:00",
+      "summary": "This time, the death cross is arriving without a big plunge first, and after selloffs this size the S&#038;P 500’s median gain over the next year is just 4.8%"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "How Cuba got drones to deter a U.S. attack — guaranteeing one instead",
-      "url": "https://fortune.com/article/cuba-drones-deter-us-attack-state-department-counterterrorism/",
-      "published_at": "2026-12-29T23:06:09+00:00",
-      "summary": "Six days before the strike, President Donald Trump told Politico there was no immediate situation requiring military action against Cuba."
+      "title": "Meta’s AI chief Alexandr Wang says he’s about ‘empowering individuals.’ The leaked tape where he says ‘humans are so stupid’ says otherwise",
+      "url": "https://fortune.com/article/alexandr-wang-meta-executives-human-values-alignment/",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "summary": "Who is aligning the executives with human values?"
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "‘Hunger, desperation and overthrow of government’: A U.S. official spelled out the Cuba strategy in 1960",
-      "url": "https://fortune.com/article/cuba-sanctions-1960-hunger-desperation-oil-cutoff-us-strikes/",
-      "published_at": "2026-12-29T23:05:32+00:00",
-      "summary": "Since January 2026, the U.S. has ended the flow of Venezuelan oil to Cuba and used pressure to prevent other nations from trading with the island."
+      "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here’s How Investors Can Own Gold in an IRA",
+      "url": "https://fortune.com/article/gold-forecast-and-gold-iras/",
+      "published_at": "2026-12-30T21:45:57+00:00",
+      "summary": "Here’s what to know about the World Gold Council’s outlook on gold prices in 2027, and what investors should consider about adding gold to their retirement portfolio."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Bill Gates’ new $10.2 billion nonprofit has no employees, two unpaid directors, and the freedom to lobby",
-      "url": "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/",
-      "published_at": "2026-12-29T18:26:20+00:00",
-      "summary": "Gates Global Philanthropy reported no employees and made just one grant in 2025. A Gates spokesperson says it won’t back candidates or engage in political activity."
+      "title": "Billionaire Ray Dalio delivers nearly $60 million to Trump Accounts, putting $250 each in the names of nearly 230,000 Connecticut kids",
+      "url": "https://fortune.com/article/ray-dalio-60-million-trump-accounts-connecticut-kids/",
+      "published_at": "2026-12-30T16:14:14+00:00",
+      "summary": "The Bridgewater founder pledged $75 million last year for an estimated 300,000 children. The number who qualified came in just under 230,000."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
-      "url": "https://fortune.com/article/oracles-larry-ellison-lvmh-tycoon-bernard-arnault-2026-biggest-billionaire-losers-shedding-combined-169-billion-in-wealth/",
-      "published_at": "2026-12-29T16:50:10+00:00",
-      "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb."
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Texas oil tycoon warns people may be ‘severely underestimating’ the Cuba conflict’s risk to crude",
-      "url": "https://fortune.com/2026/12/29/cuba-strikes-oil-prices-cody-campbell-shipping-risk/",
-      "published_at": "2026-12-29T18:46:14+00:00",
-      "summary": "Brent fell 0.7% the day the U.S. struck Havana. The bigger exposure is offshore, where 2,000 to 2,500 commercial vessels pass through the Straits of Florida each month."
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Trump says Cubans ‘will do as we say’ after the airstrikes. Here’s how it recalls the quasi-feudal era of ‘mercantilism’",
-      "url": "https://fortune.com/article/trump-cuba-airstrikes-historian-quasi-feudal-mercantilism-cobalt/",
-      "published_at": "2026-12-29T18:39:44+00:00",
-      "summary": "In 1898, when the USS Maine exploded in Havana harbor, many in the U.S. blamed Spain and called for securing Cuba against any other “attack.\""
-    },
-    {
-      "source": "Fortune",
-      "lang": "en",
-      "title": "Pete Hegseth’s $11.7 billion ‘Elite 8’ drone plan has a problem: Congress hasn’t approved the money",
-      "url": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/",
-      "published_at": "2026-12-29T16:03:21+00:00",
-      "summary": "The Pentagon has expanded Drone Dominance from cheap attack drones to eight product lines, but manufacturers want steady orders before they build more factories."
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
-      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
-      "published_at": "2026-12-29T23:15:51+00:00",
-      "summary": "<p>Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.</p><p><a href=\"https://venturebeat.com/security/an-a"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
-      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
-      "published_at": "2026-12-29T22:31:43+00:00",
-      "summary": "<p>Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.</p><p><a href=\"https://ventureb"
-    },
-    {
-      "source": "VentureBeat",
-      "lang": "en",
-      "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
-      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
-      "published_at": "2026-12-29T21:03:13+00:00",
-      "summary": "<p>On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.</p><p><a href=\"https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-"
+      "title": "How the Fed’s Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+      "url": "https://fortune.com/article/gold-prices-and-the-fed-what-investors-should-know/",
+      "published_at": "2026-12-30T20:15:16+00:00",
+      "summary": "While the Fed’s decisions on the federal funds rate can impact gold prices, it’s not the only factor. Here’s what to consider if you want to add the precious metal to your retirement portfolio."
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende"
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c"
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco"
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable"
+    },
+    {
+      "source": "MIT Tech Review",
+      "lang": "en",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I"
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "深圳，告别2026",
-      "url": "https://www.huxiu.com/article/4918410.html?f=rss",
-      "published_at": "2026-12-30T15:35:26+08:00",
+      "title": "科创板2026收官，七大亮点来了",
+      "url": "https://www.huxiu.com/article/4918813.html?f=rss",
+      "published_at": "2026-12-31T15:40:48+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "科技之外，谁将接棒？",
-      "url": "https://www.huxiu.com/article/4918409.html?f=rss",
-      "published_at": "2026-12-30T15:34:30+08:00",
+      "title": "融资超5亿的肿瘤检测企业破产",
+      "url": "https://www.huxiu.com/article/4918810.html?f=rss",
+      "published_at": "2026-12-31T15:36:29+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "谭秦东之殇，两种疾病交织",
-      "url": "https://www.huxiu.com/article/4918372.html?f=rss",
-      "published_at": "2026-12-30T15:30:31+08:00",
-      "summary": "哪有蝉儿不鸣夏？"
+      "title": "人形粗吸管",
+      "url": "https://www.huxiu.com/article/4918796.html?f=rss",
+      "published_at": "2026-12-31T15:33:48+08:00",
+      "summary": "我们对一个事物的享受似乎越来越少，追逐它的渴望却越来越强烈？"
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "“100年后，人每周只需工作15小时”，AI时代与凯恩斯1930年大萧条时代的预言",
-      "url": "https://www.huxiu.com/article/4918407.html?f=rss",
-      "published_at": "2026-12-30T15:28:50+08:00",
+      "title": "马化腾创办腾讯28年，又要重新创业了？",
+      "url": "https://www.huxiu.com/article/4918807.html?f=rss",
+      "published_at": "2026-12-31T15:20:06+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "BBA为保住中国市场还能牺牲多少身价？",
-      "url": "https://www.huxiu.com/article/4918404.html?f=rss",
-      "published_at": "2026-12-30T15:22:45+08:00",
+      "title": "小红书投的咖啡，卖了",
+      "url": "https://www.huxiu.com/article/4918806.html?f=rss",
+      "published_at": "2026-12-31T15:14:40+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "智驾的羊毛不会出在马身上",
-      "url": "https://www.huxiu.com/article/4918399.html?f=rss",
-      "published_at": "2026-12-30T15:21:47+08:00",
+      "title": "2026地产老板的科技赌局：杨国强错过500亿，孙宏斌押注AI，张玉良困于“保壳”",
+      "url": "https://www.huxiu.com/article/4918805.html?f=rss",
+      "published_at": "2026-12-31T15:13:04+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "手机将正式退出国补",
-      "url": "https://www.huxiu.com/article/4918402.html?f=rss",
-      "published_at": "2026-12-30T15:19:22+08:00",
+      "title": "美国《出口管制现代化法案》，一炮四响：中日欧和白宫一起反对",
+      "url": "https://www.huxiu.com/article/4918804.html?f=rss",
+      "published_at": "2026-12-31T15:06:37+08:00",
       "summary": ""
     },
     {
       "source": "虎嗅",
       "lang": "zh",
-      "title": "2026，普通人的护城河失守后",
-      "url": "https://www.huxiu.com/article/4918396.html?f=rss",
-      "published_at": "2026-12-30T15:13:55+08:00",
+      "title": "“全球资产定价之锚”，年末料定格“5时代”",
+      "url": "https://www.huxiu.com/article/4918802.html?f=rss",
+      "published_at": "2026-12-31T15:00:16+08:00",
       "summary": ""
     }
   ]

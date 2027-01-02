@@ -1,87 +1,159 @@
 {
-  "updated_at": "2027-01-01T08:01:24.118233+00:00",
+  "updated_at": "2027-01-02T07:39:57.983724+00:00",
   "period_hours": 24,
-  "article_count": 10,
+  "article_count": 19,
   "articles": [
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "The government squeezes in one more startup stake before 2027",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "published_at": "2027-01-01T00:27:13+00:00",
-      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
     },
     {
       "source": "TechCrunch",
       "lang": "en",
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "published_at": "2026-12-31T19:27:58+00:00",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "published_at": "2026-12-31T18:30:00+00:00",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "published_at": "2026-12-31T18:13:23+00:00",
-      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "published_at": "2026-12-31T16:10:00+00:00",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants."
-    },
-    {
-      "source": "TechCrunch",
-      "lang": "en",
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year."
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Hong Kong’s private jet hub is already back to pre-COVID levels. Its CEO says the city’s IPO comeback is fueling the surge",
-      "url": "https://fortune.com/2027/01/01/hong-kong-private-jet-hub-ipo-comeback-hkbac-vivien-lau/",
-      "published_at": "2027-01-01T05:30:00+00:00",
-      "summary": "HKBAC CEO Vivien Lau says IPO hopefuls and mainland dealmakers pass through her terminal, where passengers can board a jet in three minutes."
+      "title": "Trump admits the U.S. naval blockade wasn’t working fast enough and would take too long to win the war as he renews major combat operations",
+      "url": "https://fortune.com/2027/01/02/iran-economy-us-naval-blockade-sanctions-take-too-long-oil-revenue-trump-talks/",
+      "published_at": "2027-01-02T05:03:14+00:00",
+      "summary": "\"They don’t need money to the same extent as other places need,” Trump said."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "The bond market hasn’t ended a year like this since 1999—and you and your 7% mortgage are the loser",
-      "url": "https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest/",
-      "published_at": "2026-12-31T17:36:59+00:00",
-      "summary": "If you bought at 7% and bet you could refinance, you lost. The highest year-end Treasury yield since 1999 is hurting Washington, too."
+      "title": "U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’",
+      "url": "https://fortune.com/2027/01/01/us-iran-war-moab-mother-of-all-bombs-pickaxe-mountain-nuclear-site/",
+      "published_at": "2027-01-02T03:06:08+00:00",
+      "summary": "Bombers flew from U.S. bases and dropped “big bombs, including a MOAB,” an official told CNN on Friday night."
     },
     {
       "source": "Fortune",
       "lang": "en",
-      "title": "Meetings are not work, says Southwest Airlines CEO—and he took action by blocking his calendar every afternoon from Wednesday to Friday",
-      "url": "https://fortune.com/article/southwest-airlines-ceo-bob-jordan-meetings-not-work-blocks-off-calendar-productivity-hacks-leadership-strategy/",
-      "published_at": "2026-12-31T17:23:20+00:00",
-      "summary": "Southwest Airlines CEO Bob Jordan says too many execs mistake packed calendars for productivity. He’s found a “crazy” solution."
+      "title": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
+      "url": "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/",
+      "published_at": "2027-01-02T02:09:37+00:00",
+      "summary": "President Donald Trump confirmed the attacks Sunday evening in a Truth Social post, saying the U.S. attack consisted of missiles, aircraft, and drones."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+      "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
+      "published_at": "2027-01-01T23:07:39+00:00",
+      "summary": "Only $20 million is committed so far, and the public record doesn’t say what the military is buying."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "url": "https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/",
+      "published_at": "2027-01-01T22:37:00+00:00",
+      "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet",
+      "url": "https://fortune.com/2027/01/01/supply-chain-resilience-myth-small-suppliers-risk/",
+      "published_at": "2027-01-01T22:00:00+00:00",
+      "summary": "Before the next supply shock hits, companies should have to publish who gets cut first in a shortage—and face penalties if they refuse."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’",
+      "url": "https://fortune.com/article/why-does-david-protein-ceo-say-diet-trends-are-over-because-of-glp-1s/",
+      "published_at": "2027-01-01T16:35:14+00:00",
+      "summary": "About 10% of the U.S. population has used GLP-1 drugs, helping to create a projected $82 billion market this year."
+    },
+    {
+      "source": "Fortune",
+      "lang": "en",
+      "title": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI: ‘It’s going to be difficult to hire people’",
+      "url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
+      "published_at": "2027-01-01T16:30:17+00:00",
+      "summary": "Even after Amazon cut 30,000 jobs, Jeff Bezos predicts AI will boost productivity so much that fewer people will need to work, creating a labor shortage."
     },
     {
       "source": "MIT Tech Review",
       "lang": "en",
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "published_at": "2026-12-31T10:00:00+00:00",
-      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the"
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#823"
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "优绩主义甚至不利于人成功",
+      "url": "https://www.huxiu.com/article/4919237.html?f=rss",
+      "published_at": "2027-01-02T15:31:21+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "假如明天所有人都拥有100倍的生产力",
+      "url": "https://www.huxiu.com/article/4919236.html?f=rss",
+      "published_at": "2027-01-02T15:28:46+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "2027年第一起飞机迫降",
+      "url": "https://www.huxiu.com/article/4919238.html?f=rss",
+      "published_at": "2027-01-02T15:26:47+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "茅于轼去世：独立之精神，自由之思想",
+      "url": "https://www.huxiu.com/article/4919234.html?f=rss",
+      "published_at": "2027-01-02T15:15:55+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "2026年车企销量成绩单出炉",
+      "url": "https://www.huxiu.com/article/4919231.html?f=rss",
+      "published_at": "2027-01-02T14:32:18+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "硅谷狂生翁家翌，道歉了",
+      "url": "https://www.huxiu.com/article/4919230.html?f=rss",
+      "published_at": "2027-01-02T14:29:03+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "杭州禁穿洛丽塔，东北被骂上热搜，到底谁在纯恨东北？",
+      "url": "https://www.huxiu.com/article/4919229.html?f=rss",
+      "published_at": "2027-01-02T14:28:09+08:00",
+      "summary": ""
+    },
+    {
+      "source": "虎嗅",
+      "lang": "zh",
+      "title": "CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑",
+      "url": "https://www.huxiu.com/article/4919227.html?f=rss",
+      "published_at": "2027-01-02T14:02:57+08:00",
+      "summary": ""
     }
   ]
 }
